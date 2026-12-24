@@ -1,0 +1,26 @@
+{
+  "id": "red_clay",
+  "version": 1,
+  "label": "热带红土",
+  "note": "湿热条件下的红褐色泥浆和流挂。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "dust_color": "#A47650",
+  "mud_color": "#8B482F",
+  "rust_color": "#884124",
+  "salt_color": "#B4A489",
+  "dust": 0.61,
+  "mud": 0.88,
+  "rain": 0.76,
+  "snow": 0,
+  "salt": 0,
+  "abrasive": 0.23,
+  "humid": 0.93,
+  "settling": 0.74,
+  "wind": [
+    0.21,
+    0.41
+  ],
+  "splash_height": 1.52,
+  "grain_size": 1.22
+}

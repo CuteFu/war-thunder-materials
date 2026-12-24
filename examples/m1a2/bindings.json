@@ -1,0 +1,399 @@
+{
+  "unit": "us_m1a2_abrams",
+  "folder": "M1A2_Materials_Olive",
+  "bindings": [
+    {
+      "page": "hull",
+      "name": "mt_hull_c.dds",
+      "channel": "color",
+      "from": "m1a1_abrams_body_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "hull",
+      "name": "mt_hull_n.dds",
+      "channel": "normal",
+      "from": "m1a1_abrams_body_n"
+    },
+    {
+      "page": "hull",
+      "name": "mt_hull_ao.dds",
+      "channel": "ao",
+      "from": "m1a1_abrams_body_ao"
+    },
+    {
+      "page": "lamp",
+      "name": "mt_lamp_c.dds",
+      "channel": "color",
+      "from": "headlight_glass_c",
+      "alpha": "texture"
+    },
+    {
+      "page": "lamp",
+      "name": "mt_lamp_n.dds",
+      "channel": "normal",
+      "from": "headlight_glass_n"
+    },
+    {
+      "page": "screen_f",
+      "name": "mt_screen_f_c.dds",
+      "channel": "color",
+      "from": "net_f_c",
+      "alpha": "cutout"
+    },
+    {
+      "page": "screen_f",
+      "name": "mt_screen_f_n.dds",
+      "channel": "normal",
+      "from": "net_f_n"
+    },
+    {
+      "page": "screen_f",
+      "name": "mt_screen_f_ao.dds",
+      "channel": "ao",
+      "from": "net_f_ao"
+    },
+    {
+      "page": "screen_c",
+      "name": "mt_screen_c_c.dds",
+      "channel": "color",
+      "from": "net_c_c",
+      "alpha": "cutout"
+    },
+    {
+      "page": "screen_c",
+      "name": "mt_screen_c_n.dds",
+      "channel": "normal",
+      "from": "net_c_n"
+    },
+    {
+      "page": "screen_c",
+      "name": "mt_screen_c_ao.dds",
+      "channel": "ao",
+      "from": "net_c_ao"
+    },
+    {
+      "page": "skirts",
+      "name": "mt_skirts_c.dds",
+      "channel": "color",
+      "from": "m1a1_abrams_body_add_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "skirts",
+      "name": "mt_skirts_n.dds",
+      "channel": "normal",
+      "from": "m1a1_abrams_body_add_n"
+    },
+    {
+      "page": "skirts",
+      "name": "mt_skirts_ao.dds",
+      "channel": "ao",
+      "from": "m1a1_abrams_body_add_ao"
+    },
+    {
+      "page": "guard",
+      "name": "mt_guard_c.dds",
+      "channel": "color",
+      "from": "m1a2_abrams_body_add_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "guard",
+      "name": "mt_guard_n.dds",
+      "channel": "normal",
+      "from": "m1a2_abrams_body_add_n"
+    },
+    {
+      "page": "guard",
+      "name": "mt_guard_ao.dds",
+      "channel": "ao",
+      "from": "m1a2_abrams_body_add_ao"
+    },
+    {
+      "page": "turret",
+      "name": "mt_turret_c.dds",
+      "channel": "color",
+      "from": "m1a2_abrams_turret_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "turret",
+      "name": "mt_turret_n.dds",
+      "channel": "normal",
+      "from": "m1a2_abrams_turret_n"
+    },
+    {
+      "page": "turret",
+      "name": "mt_turret_ao.dds",
+      "channel": "ao",
+      "from": "m1a2_abrams_turret_ao"
+    },
+    {
+      "page": "roll",
+      "name": "mt_roll_c.dds",
+      "channel": "color",
+      "from": "bag_roll_b_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "roll",
+      "name": "mt_roll_n.dds",
+      "channel": "normal",
+      "from": "bag_roll_b_n"
+    },
+    {
+      "page": "roll",
+      "name": "mt_roll_ao.dds",
+      "channel": "ao",
+      "from": "bag_roll_b_ao"
+    },
+    {
+      "page": "can",
+      "name": "mt_can_c.dds",
+      "channel": "color",
+      "from": "water_barrel_a_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "can",
+      "name": "mt_can_n.dds",
+      "channel": "normal",
+      "from": "water_barrel_a_n"
+    },
+    {
+      "page": "can",
+      "name": "mt_can_ao.dds",
+      "channel": "ao",
+      "from": "water_barrel_a_ao"
+    },
+    {
+      "page": "pack",
+      "name": "mt_pack_c.dds",
+      "channel": "color",
+      "from": "bag_a_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "pack",
+      "name": "mt_pack_n.dds",
+      "channel": "normal",
+      "from": "bag_a_n"
+    },
+    {
+      "page": "pack",
+      "name": "mt_pack_ao.dds",
+      "channel": "ao",
+      "from": "bag_a_ao"
+    },
+    {
+      "page": "mount",
+      "name": "mt_mount_c.dds",
+      "channel": "color",
+      "from": "mg_mount_m1a2_abrams_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "mount",
+      "name": "mt_mount_n.dds",
+      "channel": "normal",
+      "from": "mg_mount_m1a2_abrams_n"
+    },
+    {
+      "page": "mount",
+      "name": "mt_mount_ao.dds",
+      "channel": "ao",
+      "from": "mg_mount_m1a2_abrams_ao"
+    },
+    {
+      "page": "m240",
+      "name": "mt_m240_c.dds",
+      "channel": "color",
+      "from": "mg_m240_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "m240",
+      "name": "mt_m240_n.dds",
+      "channel": "normal",
+      "from": "mg_m240_n"
+    },
+    {
+      "page": "box",
+      "name": "mt_box_c.dds",
+      "channel": "color",
+      "from": "m1a1_abrams_ammo_box_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "box",
+      "name": "mt_box_n.dds",
+      "channel": "normal",
+      "from": "m1a1_abrams_ammo_box_n"
+    },
+    {
+      "page": "box",
+      "name": "mt_box_ao.dds",
+      "channel": "ao",
+      "from": "m1a1_abrams_ammo_box_ao"
+    },
+    {
+      "page": "belt_762",
+      "name": "mt_belt_762_c.dds",
+      "channel": "color",
+      "from": "mg_browning_m1919a4_ammo_c",
+      "alpha": "texture"
+    },
+    {
+      "page": "belt_762",
+      "name": "mt_belt_762_n.dds",
+      "channel": "normal",
+      "from": "mg_browning_m1919a4_ammo_n"
+    },
+    {
+      "page": "belt_762",
+      "name": "mt_belt_762_ao.dds",
+      "channel": "ao",
+      "from": "mg_browning_m1919a4_ammo_ao"
+    },
+    {
+      "page": "m2hb",
+      "name": "mt_m2hb_c.dds",
+      "channel": "color",
+      "from": "mg_browning_m2hb_c",
+      "alpha": "texture"
+    },
+    {
+      "page": "m2hb",
+      "name": "mt_m2hb_n.dds",
+      "channel": "normal",
+      "from": "mg_browning_m2hb_n"
+    },
+    {
+      "page": "m2hb",
+      "name": "mt_m2hb_ao.dds",
+      "channel": "ao",
+      "from": "mg_browning_m2hb_ao"
+    },
+    {
+      "page": "belt_50",
+      "name": "mt_belt_50_c.dds",
+      "channel": "color",
+      "from": "mg_browning_m2hb_ammo_c",
+      "alpha": "texture"
+    },
+    {
+      "page": "belt_50",
+      "name": "mt_belt_50_n.dds",
+      "channel": "normal",
+      "from": "mg_browning_m2hb_ammo_n"
+    },
+    {
+      "page": "belt_50",
+      "name": "mt_belt_50_ao.dds",
+      "channel": "ao",
+      "from": "mg_browning_m2hb_ammo_ao"
+    },
+    {
+      "page": "gun",
+      "name": "mt_gun_c.dds",
+      "channel": "color",
+      "from": "m1a2_abrams_gun_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "gun",
+      "name": "mt_gun_n.dds",
+      "channel": "normal",
+      "from": "m1a2_abrams_gun_n"
+    },
+    {
+      "page": "gun",
+      "name": "mt_gun_ao.dds",
+      "channel": "ao",
+      "from": "m1a2_abrams_gun_ao"
+    },
+    {
+      "page": "bore",
+      "name": "mt_bore_c.dds",
+      "channel": "color",
+      "from": "smooth_barrel_a_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "bore",
+      "name": "mt_bore_n.dds",
+      "channel": "normal",
+      "from": "smooth_barrel_a_n"
+    },
+    {
+      "page": "apu",
+      "name": "mt_apu_c.dds",
+      "channel": "color",
+      "from": "m1a1_aim_abrams_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "apu",
+      "name": "mt_apu_n.dds",
+      "channel": "normal",
+      "from": "m1a1_aim_abrams_n"
+    },
+    {
+      "page": "apu",
+      "name": "mt_apu_ao.dds",
+      "channel": "ao",
+      "from": "m1a1_aim_abrams_ao"
+    },
+    {
+      "page": "track",
+      "name": "mt_track_c.dds",
+      "channel": "color",
+      "from": "us_m1a2_abrams_phys_track_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "track",
+      "name": "mt_track_n.dds",
+      "channel": "normal",
+      "from": "us_m1a2_abrams_phys_track_n"
+    },
+    {
+      "page": "track",
+      "name": "mt_track_ao.dds",
+      "channel": "ao",
+      "from": "us_m1a2_abrams_phys_track_ao"
+    },
+    {
+      "page": "distant",
+      "name": "mt_distant_c.dds",
+      "channel": "color",
+      "from": "us_m1a2_abrams_track_c",
+      "alpha": "paint_mask"
+    },
+    {
+      "page": "distant",
+      "name": "mt_distant_n.dds",
+      "channel": "normal",
+      "from": "us_m1a2_abrams_track_n"
+    },
+    {
+      "page": "distant",
+      "name": "mt_distant_ao.dds",
+      "channel": "ao",
+      "from": "us_m1a2_abrams_track_ao"
+    },
+    {
+      "page": "olive",
+      "name": "mt_olive.dds",
+      "channel": "color",
+      "from": "us_camo_olive"
+    },
+    {
+      "page": "inner",
+      "name": "mt_inner.dds",
+      "channel": "color",
+      "from": "ger_camo_inside_elfebein"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "factory",
+  "version": 1,
+  "label": "新出厂",
+  "note": "几乎完整的漆面和少量装配油脂。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "exposure": 0.18,
+  "damage": 0.05,
+  "dirt": 0.115,
+  "oxidation": 0.012,
+  "grease": 0.15,
+  "fade": 0.03
+}

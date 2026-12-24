@@ -1,0 +1,370 @@
+{
+  "Alpha": {
+    "trial": {},
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 0,
+    "channels": {
+      "color": 0,
+      "alpha": 0,
+      "normal": 0,
+      "roughness": 0,
+      "metallic": 0,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 0,
+      "snow": 0,
+      "wet": 0,
+      "rust": 0,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Dust": {
+    "trial": {
+      "environment": "desert_dust"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 582863,
+    "channels": {
+      "color": 2503409,
+      "alpha": 0,
+      "normal": 771562,
+      "roughness": 2500385,
+      "metallic": 1680015,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 2502436,
+      "snow": 0,
+      "wet": 2486867,
+      "rust": 521422,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Sand": {
+    "trial": {
+      "paint": "us_sand"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 0,
+    "channels": {
+      "color": 1806986,
+      "alpha": 0,
+      "normal": 0,
+      "roughness": 1759877,
+      "metallic": 0,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 0,
+      "snow": 0,
+      "wet": 0,
+      "rust": 0,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Wear": {
+    "trial": {
+      "condition": "heavy"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 582708,
+    "channels": {
+      "color": 2449572,
+      "alpha": 0,
+      "normal": 483698,
+      "roughness": 2383948,
+      "metallic": 1045718,
+      "ao": 0,
+      "wear": 876791,
+      "dirt": 2502111,
+      "snow": 0,
+      "wet": 2039517,
+      "rust": 672087,
+      "coverage": 0
+    },
+    "mean_wear": 0.1304686
+  },
+  "Mud": {
+    "trial": {
+      "environment": "wet_mud"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 582863,
+    "channels": {
+      "color": 2503491,
+      "alpha": 0,
+      "normal": 972721,
+      "roughness": 2503042,
+      "metallic": 1100069,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 2454904,
+      "snow": 0,
+      "wet": 2503491,
+      "rust": 602125,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Snow": {
+    "trial": {
+      "environment": "winter_snow"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 582863,
+    "channels": {
+      "color": 2489054,
+      "alpha": 0,
+      "normal": 1424751,
+      "roughness": 2487904,
+      "metallic": 1464535,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 2419168,
+      "snow": 1127406,
+      "wet": 2503491,
+      "rust": 555452,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Salt": {
+    "trial": {
+      "environment": "coastal_salt"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 582863,
+    "channels": {
+      "color": 2501946,
+      "alpha": 0,
+      "normal": 738458,
+      "roughness": 2483668,
+      "metallic": 1615048,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 2496634,
+      "snow": 0,
+      "wet": 2503491,
+      "rust": 637018,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Factory": {
+    "trial": {
+      "condition": "factory"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 582863,
+    "channels": {
+      "color": 2493682,
+      "alpha": 0,
+      "normal": 1024493,
+      "roughness": 2409663,
+      "metallic": 1467643,
+      "ao": 0,
+      "wear": 975795,
+      "dirt": 2503457,
+      "snow": 0,
+      "wet": 2486867,
+      "rust": 586804,
+      "coverage": 0
+    },
+    "mean_wear": 0.0035208
+  },
+  "Three": {
+    "trial": {
+      "paint": "de_three"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 0,
+    "channels": {
+      "color": 1805884,
+      "alpha": 0,
+      "normal": 0,
+      "roughness": 1767671,
+      "metallic": 0,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 0,
+      "snow": 0,
+      "wet": 0,
+      "rust": 0,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Pixel": {
+    "trial": {
+      "paint": "cn_digital"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 0,
+    "channels": {
+      "color": 1804850,
+      "alpha": 0,
+      "normal": 0,
+      "roughness": 1760534,
+      "metallic": 0,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 0,
+      "snow": 0,
+      "wet": 0,
+      "rust": 0,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Olive4BO": {
+    "trial": {
+      "paint": "ussr_4bo"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 0,
+    "channels": {
+      "color": 1805859,
+      "alpha": 0,
+      "normal": 0,
+      "roughness": 1769633,
+      "metallic": 0,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 0,
+      "snow": 0,
+      "wet": 0,
+      "rust": 0,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Summer": {
+    "trial": {
+      "paint": "uk_two"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 0,
+    "channels": {
+      "color": 1805410,
+      "alpha": 0,
+      "normal": 0,
+      "roughness": 1761694,
+      "metallic": 0,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 0,
+      "snow": 0,
+      "wet": 0,
+      "rust": 0,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Two": {
+    "trial": {
+      "paint": "jp_two"
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 0,
+    "channels": {
+      "color": 1806317,
+      "alpha": 0,
+      "normal": 0,
+      "roughness": 1765927,
+      "metallic": 0,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 0,
+      "snow": 0,
+      "wet": 0,
+      "rust": 0,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  },
+  "Scratches": {
+    "trial": {
+      "adjust": {
+        "condition": {
+          "damage": 1.64
+        }
+      }
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 259558,
+    "channels": {
+      "color": 624232,
+      "alpha": 0,
+      "normal": 297102,
+      "roughness": 710025,
+      "metallic": 449134,
+      "ao": 0,
+      "wear": 885542,
+      "dirt": 334302,
+      "snow": 0,
+      "wet": 521,
+      "rust": 299893,
+      "coverage": 0
+    },
+    "mean_wear": 0.1340993
+  },
+  "Pigment": {
+    "trial": {
+      "adjust": {
+        "paint": {
+          "colors": [
+            "#B8A37B"
+          ]
+        }
+      }
+    },
+    "cached": 17,
+    "valid": 2503491,
+    "fixed": 582863,
+    "fixed_changed": 0,
+    "channels": {
+      "color": 1782569,
+      "alpha": 0,
+      "normal": 0,
+      "roughness": 0,
+      "metallic": 0,
+      "ao": 0,
+      "wear": 0,
+      "dirt": 0,
+      "snow": 0,
+      "wet": 0,
+      "rust": 0,
+      "coverage": 0
+    },
+    "mean_wear": 0.0903347
+  }
+}

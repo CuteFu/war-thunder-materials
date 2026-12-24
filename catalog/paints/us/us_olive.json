@@ -1,0 +1,21 @@
+{
+  "id": "us_olive",
+  "version": 1,
+  "label": "美军 · 深橄榄绿",
+  "note": "与几何实验的深绿主色对齐。",
+  "source": "us_modern",
+  "confidence": "风格近似",
+  "operator": "us",
+  "branch": "ground",
+  "era": "modern",
+  "scheme": "olive",
+  "colors": [
+    "#394136"
+  ],
+  "mode": "solid",
+  "motif": 1.6,
+  "softness": 0.018,
+  "finish_offset": -0.011,
+  "aging": 0.96,
+  "primer": "#4C3B2D"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "headlight",
+  "version": 1,
+  "label": "大灯玻璃",
+  "note": "半透明灯罩，配合 lens 特征生成纹路。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "glass",
+  "finish": "fixed",
+  "color": "#7E918F",
+  "under": "#829492",
+  "primer": "#634A39",
+  "rough": 0.146,
+  "metal": 0.129,
+  "grain": 0.14,
+  "variation": 0.38,
+  "wear": 0.02,
+  "soil": 0.25,
+  "wet": 0.52,
+  "rust": 0,
+  "under_metal": 0.12,
+  "alpha": 0.43
+}

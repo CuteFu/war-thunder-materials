@@ -1,0 +1,23 @@
+{
+  "id": "armor_steel",
+  "version": 1,
+  "label": "轧制装甲漆",
+  "note": "钢质车体、炮塔与裙板的通用漆层。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "paint",
+  "finish": "steel",
+  "color": "#45503D",
+  "under": "#88837D",
+  "primer": "#634A39",
+  "rough": 0.543,
+  "metal": 0.021,
+  "grain": 1,
+  "variation": 1,
+  "wear": 1,
+  "soil": 1,
+  "wet": 1,
+  "rust": 0.88,
+  "under_metal": 0.82,
+  "alpha": 1.0
+}

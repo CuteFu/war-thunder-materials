@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>部件复核 · WT Materials</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e5eae9;background:#121819;font:14px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1490px;margin:auto;padding:28px 3vw}header,nav,.row,.section{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:23px;letter-spacing:1px}h2{font-size:17px;word-break:break-all}small,.sub,label{font-size:13px;color:#a5b9b7}
+button,select,input,.btn{border:1px solid #405052;border-radius:6px;background:#243031;color:#e4eded;padding:8px 12px;font:inherit;cursor:pointer}
+select,input{max-width:100%}button:hover,.btn:hover,button.on{border-color:#a6dec4;color:#c8f3e1}button:disabled{opacity:.4;cursor:default}
+button.accent{background:#b5e5b9;color:#122020;border-color:#b5e5b9;font-weight:650}.top{font:12px Consolas,monospace;letter-spacing:1.7px;color:#b5e5b9}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,31%);gap:18px;margin:24px 0 16px}
+section,aside{border:1px solid #344344;background:#192223;border-radius:12px;overflow:hidden}
+.pad{padding:17px 20px}nav{display:flex;justify-content:flex-start;gap:6px}nav button{padding:5px 14px}
+canvas{display:block;width:100%;aspect-ratio:16/9;cursor:crosshair;background:radial-gradient(ellipse,#303f42,#141b1d)}
+#items{height:435px;overflow:auto;border-top:1px solid #344344}#items button{display:grid;width:100%;grid-template-columns:15px 1fr auto;align-items:center;column-gap:10px;text-align:left;border:0;border-bottom:1px solid #293637;border-radius:0;background:none;padding:12px 15px;overflow-wrap:anywhere}
+#items button.on{background:#2a4138;box-shadow:inset 3px 0 #b5e5b9}
+#items i{display:block;height:12px;width:12px;border-radius:50%}#items small{font-size:12px}.hint{color:#c8dbd8;font-size:13px;margin-top:6px}
+#find{flex:1;min-width:120px;cursor:text}
+form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}form label{display:grid;gap:5px;min-width:0}form select,form input{width:100%;min-width:0}form label[hidden]{display:none}.hint,.sub,.low,#log{overflow-wrap:anywhere}
+#leftline input:invalid{border-color:#ffb467}
+.tag{display:inline-block;padding:4px 9px;border:1px solid #536562;border-radius:3px;font-size:12px;color:#b5e5b9}
+#issues{color:#efbe7b}#progress{height:3px;background:#91d1a3;margin:9px 0 0;transition:width .18s}
+#log{color:#ffda93;margin:12px 0}.foot{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}.low{margin-top:13px;color:#9eb2b1;font-size:13px}
+@media(max-width:950px){.layout{grid-template-columns:1fr}#items{height:270px}form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main>
+<header><div><div class="top">WT MATERIALS　 /　 PART REVIEW</div><h1>部件与材质复核</h1></div><div class="row"><span id="how" class="tag"></span><div class="sub" id="meta"></div></div></header>
+<div class="layout">
+<section>
+<div class="pad section"><nav id="views"></nav><button id="clear">显示全部</button></div>
+<canvas width="960" height="540" id="view" title="点击部件定位"></canvas>
+<div class="pad">
+<div class="section"><h2 id="current"></h2><span class="sub" id="extent"></span></div>
+<div class="hint" id="issues"></div>
+<div id="advice" class="hint"></div>
+<div class="row" style="margin:12px 0"><span id="status" class="tag"></span><button type="button" id="accept">确认当前部件</button></div>
+<form id="edit"><label>基础材质<select id="material"></select></label><label>部件特征<select id="feature"></select></label><label>共用 UV 时的优先级<input id="priority" type="number" min="-99999" max="99999" step="1"></label><label id="axisLabel" hidden>特征轴<select id="axis"><option>X</option><option>Y</option><option>Z</option></select></label>
+<label id="leftline" hidden>水线高度（距底部，米）<input id="waterline" type="number" step="any" min="0" placeholder="需根据模型填写"></label></form>
+<p class="low">点选模型上的色块或右侧名称进行修改。位置相同的部件可换视角检查。编号只表示几何分组。</p>
+</div>
+</section>
+<aside>
+<div class="pad"><div class="row"><h2 id="progressText"></h2><button id="next">下一项待核对</button></div><div id="progress"></div>
+<div class="row" style="margin-top:15px"><input type="search" id="find" placeholder="查找部件名称或编号" aria-label="查找部件"><label><input id="missing" type="checkbox">只看待核对</label></div></div>
+<div id="items"></div><div class="pad"><div class="row"><label class="btn" for="load">导入已有部件表</label><input hidden type="file" id="load" accept=".json"><button id="draft">保存草稿</button></div><p class="low">部件表需要与本模型的几何指纹一致。当前页面在本地工作，不会上传模型或请求 AI。</p></div>
+</aside>
+</div>
+<section class="pad">
+<div class="section"><h2>生成方案</h2><span class="sub" id="fingerprint"></span></div>
+<form><label>漆面<select id="paint"></select></label><label>环境<select id="environment"></select></label><label>车况<select id="condition"></select></label></form>
+<form style="grid-template-columns:1fr"><label>修改说明（可选）<input id="memo" maxlength="500" placeholder="例如，车灯旁的小片是橡胶密封圈"></label></form>
+<div id="log" role="status"></div>
+<div class="foot"><button id="patch">导出修改记录</button><button id="parts">导出部件表</button><button id="save" class="accent">确认并导出任务</button></div>
+<p class="low">将导出的任务放回本页面所在目录，使模型相对路径保持有效。多张贴图页和局部区域修正可在 JSON 中继续调整。</p>
+</section>
+</main>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+"use strict";
+const $=s=>document.getElementById(s),src=JSON.parse($("data").textContent),job=src.job,parts=src.geometry.parts,ctx=$("view").getContext("2d",{willReadFrequently:true}),mats=new Map(src.library.materials);
+let active=0,index=0,raw=[],chosen=false;
+const original=JSON.parse(JSON.stringify(job)),review=new Set(job.decision.todo||[]);
+const target=i=>job.parts[parts[i].name],idText=i=>String(i+1).padStart(3,"0"),note=s=>$("log").textContent=s;
+$("how").textContent="分配方式　"+src.route;
+$("meta").textContent=src.geometry.triangles.toLocaleString()+" 个三角面　·　"+src.geometry.size_m.map(n=>n.toFixed(2)).join(" × ")+" 米";
+$("fingerprint").textContent=src.geometry.geometry_id.slice(0,20);
+function options(id,opts){for(let [k,v] of opts)$(id).add(new Option(v,k))}
+options("material",[["","待指定"],...src.library.materials]);
+options("feature",src.features.map((f,i)=>[f,["普通表面","裙板","顶部踏板","一体式负重轮","履带","排气","焊缝","灯罩纹理","织物包覆","接头","固定翼前缘","桨尖磨损","船壳水线"][i]]));
+for(let key of ["paint","condition","environment"]){options(key,src.library[key+"s"]);$(key).value=job[key];$(key).onchange=e=>job[key]=e.target.value}
+for(const f of document.forms)f.onsubmit=e=>e.preventDefault();
+function draw(){
+ if(!raw[index])return;
+ const rgb=raw[index],frame=ctx.createImageData(960,540),buf=frame.data;
+ for(let b=0;b<rgb.length;b+=4){
+  const id=rgb[b]+256*rgb[b+1];
+  if(!id)continue;
+  let tone=rgb[b+2]/255,cl=src.palette[id];
+  if(chosen&&active+1!==id){cl=[122,139,146];tone*=.62}
+  if(chosen&&active+1===id)tone=Math.min(1.18,tone*1.18);
+  for(let k=0;k<3;k++)buf[b+k]=cl[k]*tone;
+  buf[b+3]=255;
+ }
+ ctx.putImageData(frame,0,0);
+}
+function show(ix){index=ix;Array.from($("views").children).forEach((b,j)=>b.classList.toggle("on",j===ix));draw()}
+src.views.forEach(([label,b64],i)=>{
+ let btn=document.createElement("button");btn.textContent=label;btn.onclick=()=>show(i);$("views").append(btn);
+ let pic=new Image();pic.onload=()=>{let a=document.createElement("canvas");a.width=960;a.height=540;let g=a.getContext("2d");g.drawImage(pic,0,0);raw[i]=g.getImageData(0,0,960,540).data;if(index===i)draw()};pic.src="data:image/png;base64,"+b64;
+});
+function waterNeeded(){return parts.some((p,i)=>target(i).feature==="waterline")||(job.regions||[]).some(r=>r.set?.feature==="waterline")}
+function waterOK(){return !waterNeeded()||(job.waterline_m>0&&job.waterline_m<src.geometry.size_m[2])}
+function features(){
+ const spec=target(active),f=spec.feature;
+ $("axisLabel").hidden=!["leading","rotor","roadwheel"].includes(f);
+ $("axis").value=spec.axis||"Y";
+ $("leftline").hidden=!waterNeeded();
+ $("waterline").value=job.waterline_m??"";
+}
+$("axis").onchange=e=>{target(active).axis=e.target.value;dirty()};
+$("waterline").oninput=e=>{
+ if(e.target.value==="")delete job.waterline_m;else job.waterline_m=Number(e.target.value);
+ note(waterOK()?"":"水线应高于 0 米，低于 "+src.geometry.size_m[2]+" 米，修改会影响整船。");refresh()
+};
+function refresh(){
+ let list=$("items"),text=$("find").value.toLowerCase(),originalScroll=list.scrollTop,done=0;
+ list.replaceChildren();
+ parts.forEach((part,i)=>{
+  let spec=target(i),ok=mats.has(spec.material)&&!review.has(part.name);
+  if(ok)done++;
+  if(($("missing").checked&&ok)||!(idText(i)+" "+part.name).toLowerCase().includes(text))return;
+  let row=document.createElement("button"),dot=document.createElement("i"),label=document.createElement("span"),hint=document.createElement("small");
+  dot.style.background="rgb("+src.palette[i+1].join(",")+")";label.textContent=idText(i)+"　"+part.name;
+  hint.textContent=ok?mats.get(spec.material):"待核对";if(!ok)hint.style.color="#ffce85";row.append(dot,label,hint);row.classList.toggle("on",i===active);row.onclick=()=>select(i,true,false);list.append(row)
+ });
+ list.scrollTop=originalScroll;$("progressText").textContent="已确认 "+done+" / "+parts.length;$("progress").style.width=100*done/parts.length+"%";
+ $("save").disabled=$("parts").disabled=$("patch").disabled=!waterOK();
+ if(done!==parts.length)$("save").disabled=$("parts").disabled=true;
+ $("next").disabled=done===parts.length;
+ const has=mats.has(target(active).material),pending=review.has(parts[active].name);
+ $("status").textContent=!has?"请选择材质":pending?"待核对":"已确认";
+ $("accept").disabled=!has||!pending;
+}
+function select(i,highlight=true,scroll=true){
+ active=i;chosen=highlight;
+ const p=parts[active],sp=target(active);
+ const guess=src.proposals?.groups?.[i];
+ $("advice").textContent=guess?[guess.label,guess.score===null?"":"规则分 "+guess.score,guess.rule,...guess.why].filter(Boolean).join("  ·  "):"";
+ $("current").textContent=idText(i)+"　"+p.name;
+ $("extent").textContent=p.bounds_m[1].map((x,j)=>Math.round((x-p.bounds_m[0][j])*1000)).join(" × ")+" mm　·　"+p.triangles+" 面";
+ $("issues").textContent=[p.degenerate&&p.degenerate+" 个退化面",p.zero_uv&&p.zero_uv+" 个退化 UV",p.external_uv&&p.external_uv+" 个越界 UV"].filter(Boolean).join(" / ");
+ $("material").value=sp.material||"";$("feature").value=sp.feature||"plain";$("priority").value=sp.priority||0;
+ features();refresh();if(scroll)$("items").querySelector(".on")?.scrollIntoView({block:"nearest"});draw()
+}
+$("view").onclick=e=>{
+ if(!raw[index])return;
+ const box=$("view").getBoundingClientRect(),x=Math.floor((e.clientX-box.left)/box.width*960),y=Math.floor((e.clientY-box.top)/box.height*540),k=4*(y*960+x);
+ let id=raw[index][k]+256*raw[index][k+1];
+ if(id){$("find").value="";$("missing").checked=false;select(id-1)}else{chosen=false;draw()}
+};
+$("clear").onclick=()=>{chosen=false;draw()};
+function dirty(){review.add(parts[active].name);features();refresh()}
+$("material").onchange=e=>{const s=target(active);if(s.material!==e.target.value){for(const k of ["adjust","feature","scale","axis","tire","rough_offset"])delete s[k];$("feature").value="plain"}s.material=e.target.value||null;dirty()};
+$("accept").onclick=()=>{if(mats.has(target(active).material)){review.delete(parts[active].name);refresh();if(!$("next").disabled)$("next").click()}};
+$("feature").onchange=e=>{const spec=target(active);spec.feature=e.target.value;spec.axis=({leading:"X",rotor:"Z",roadwheel:"Y"})[spec.feature]||spec.axis||"Y";dirty()};
+$("priority").onchange=e=>{let value=Number(e.target.value);if(Number.isInteger(value)&&Math.abs(value)<=99999){target(active).priority=value;dirty()}else e.target.value=target(active).priority||0};
+$("find").oninput=$("missing").onchange=refresh;
+$("next").onclick=()=>{for(let i=1;i<=parts.length;i++){const id=(active+i)%parts.length;if(!mats.has(target(id).material)||review.has(parts[id].name)){$("find").value="";select(id);break}}};
+$("load").onchange=async e=>{
+ try{
+  const data=JSON.parse(await e.target.files[0].text());
+  if(data.geometry_id!==job.geometry_id||!data.parts)throw Error("几何指纹或格式不匹配");
+  for(let p of parts)if(!Object.hasOwn(data.parts,p.name)||!data.parts[p.name]||typeof data.parts[p.name]!=="object")throw Error("部件表不完整");
+  if(Object.keys(data.parts).length!==parts.length)throw Error("包含额外分组");
+  job.parts=data.parts;
+  review.clear();for(let p of parts)if(!mats.has(data.parts[p.name].material)||(data.decision?.todo||[]).includes(p.name)||!["ready","reviewed"].includes(data.decision?.status))review.add(p.name);
+  if(data.decision?.status==="pending"&&Array.isArray(data.decision.todo)){review.clear();for(let p of parts)if(!mats.has(data.parts[p.name].material)||data.decision.todo.includes(p.name))review.add(p.name)}
+  if(data.regions)job.regions=data.regions;
+  if(data.pages)job.pages=data.pages;
+  if(data.waterline_m!==undefined)job.waterline_m=data.waterline_m;
+  note("已导入，请检查材质和贴图页。");select(0,false)
+ }catch(err){note("无法导入　"+err.message)}
+ e.target.value=""
+};
+function save(draft=false,map=false){
+ const copy=JSON.parse(JSON.stringify(job));copy.decision.todo=[...review];
+ copy.decision.status=draft?"pending":job.decision.route==="review"?"reviewed":"ready";
+ if(!draft){
+  copy.decision.note=$("memo").value.trim()||"人工复核 · 已核对本地分件页";
+  const changed=parts.filter((p,i)=>JSON.stringify(target(i))!==JSON.stringify(original.parts[p.name])).map(p=>p.name);
+  (copy.decision.history??=[]).push({by:"人工复核",note:copy.decision.note,changed,accepted:(original.decision.todo||[]).filter(n=>!changed.includes(n))});
+ }
+ const out=map?{geometry_id:copy.geometry_id,decision:copy.decision,parts:copy.parts,regions:copy.regions||[],pages:copy.pages,waterline_m:copy.waterline_m}:copy;
+ const filename=map?"parts.json":draft?"draft.json":"reviewed.json";
+ const a=document.createElement("a"),url=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:"application/json"}));a.href=url;a.download=filename;
+ a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);note("已请求保存 "+filename+"。请保留原始任务备份。")
+}
+$("patch").onclick=()=>{
+ const data={geometry_id:job.geometry_id,by:"人工复核",note:$("memo").value.trim()||"本地交互复核页核对",accept:[],parts:{},regions:[],settings:{}};
+ for(const [i,p] of parts.entries()){
+  if(review.has(p.name)||!mats.has(target(i).material))continue;
+  if(JSON.stringify(original.parts[p.name])!==JSON.stringify(target(i)))Object.defineProperty(data.parts,p.name,{enumerable:true,value:target(i)});
+  else if((original.decision.todo||[]).includes(p.name))data.accept.push(i+1);
+ }
+ for(const k of ["paint","condition","environment","waterline_m"])if(job[k]!==original[k])data.settings[k]=job[k];
+ if(!data.accept.length&&!Object.keys(data.parts).length&&!Object.keys(data.settings).length){note("还没有已确认的改动。");return}
+ const a=document.createElement("a"),url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));
+ a.href=url;a.download="feedback.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+ note("已导出复核记录。单独导入的局部区域或页设置请用完整任务导出。")
+};
+$("draft").onclick=()=>save(true);$("save").onclick=()=>save();$("parts").onclick=()=>save(false,true);
+show(0);select(Math.max(0,parts.findIndex(p=>review.has(p.name))),false,false);
+</script>
+</html>

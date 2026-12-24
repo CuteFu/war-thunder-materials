@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "model": "surveyor.glb",
+  "units": "m",
+  "up": "auto",
+  "vehicle": "tracked",
+  "origin": "unknown",
+  "paint": "cn_digital",
+  "environment": "red_clay",
+  "condition": "light",
+  "seed": 1042,
+  "size": 1024,
+  "rays": 24,
+  "gutter": 4,
+  "mapping": "parts.json",
+  "parts": {
+    "01_tub": {
+      "material": "cast_armor"
+    }
+  }
+}

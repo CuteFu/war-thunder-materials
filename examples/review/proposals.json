@@ -1,0 +1,484 @@
+{
+  "geometry_id": "e3f18135f24dfc1a6aee9996dfd1012b3ece35af3a69162e73b9aed16a38195a",
+  "vehicle": "tracked",
+  "forward": "auto",
+  "threshold": 0.8,
+  "names_used": true,
+  "total": 32,
+  "pending": 19,
+  "groups": [
+    {
+      "name": "01_tub",
+      "role": "H",
+      "label": "车体",
+      "score": 0.97,
+      "rule": "大跨度低位壳体",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel"
+      }
+    },
+    {
+      "name": "02_deck",
+      "role": "?",
+      "label": "未判定",
+      "score": 0.21,
+      "rule": "多义组合，无法稳判",
+      "review": true,
+      "why": [
+        "跨越主体，检查混合表面",
+        "形状不足以区分用途",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": null
+      }
+    },
+    {
+      "name": "03_hinges",
+      "role": "T",
+      "label": "炮塔",
+      "score": 0.93,
+      "rule": "高位中央大壳体",
+      "review": true,
+      "why": [
+        "跨越主体，检查混合表面"
+      ],
+      "spec": {
+        "material": "cast_armor"
+      }
+    },
+    {
+      "name": "04_sensor_pod",
+      "role": "C",
+      "label": "织物",
+      "score": 0.51,
+      "rule": "中上部不规则防护套候选",
+      "review": true,
+      "why": [
+        "关键或容易混淆的材质",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "canvas",
+        "feature": "wrap"
+      }
+    },
+    {
+      "name": "05_optics",
+      "role": "O",
+      "label": "观瞄镜片",
+      "score": 0.73,
+      "rule": "名称提示观瞄镜片，炮塔顶圆盖候选",
+      "review": true,
+      "why": [
+        "关键或容易混淆的材质",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "optic",
+        "feature": "lens"
+      }
+    },
+    {
+      "name": "06_filter",
+      "role": "V",
+      "label": "观瞄装置",
+      "score": 0.53,
+      "rule": "高处独立小型装置",
+      "review": true,
+      "why": [
+        "关键或容易混淆的材质",
+        "形状不足以区分用途",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "armor_steel"
+      }
+    },
+    {
+      "name": "07_gaskets",
+      "role": "T",
+      "label": "炮塔",
+      "score": 0.93,
+      "rule": "高位中央大壳体",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "cast_armor"
+      }
+    },
+    {
+      "name": "08_fasteners",
+      "role": "?",
+      "label": "未判定",
+      "score": 0.21,
+      "rule": "多义组合，无法稳判",
+      "review": true,
+      "why": [
+        "跨越主体，检查混合表面",
+        "形状不足以区分用途",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": null
+      }
+    },
+    {
+      "name": "09_lamp",
+      "role": "L",
+      "label": "前灯与照明",
+      "score": 0.73,
+      "rule": "名称提示前灯与照明，多义组合，无法稳判",
+      "review": true,
+      "why": [
+        "关键或容易混淆的材质",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "headlight",
+        "feature": "lens"
+      }
+    },
+    {
+      "name": "10_marker",
+      "role": "Y",
+      "label": "钢索",
+      "score": 0.64,
+      "rule": "沿外壳的细长形曲件",
+      "review": true,
+      "why": [
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "tow_cable"
+      }
+    },
+    {
+      "name": "11_walkways",
+      "role": "?",
+      "label": "未判定",
+      "score": 0.21,
+      "rule": "多义组合，无法稳判",
+      "review": true,
+      "why": [
+        "形状不足以区分用途",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": null
+      }
+    },
+    {
+      "name": "12_vents",
+      "role": "C",
+      "label": "织物",
+      "score": 0.51,
+      "rule": "中上部不规则防护套候选",
+      "review": true,
+      "why": [
+        "关键或容易混淆的材质",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "canvas",
+        "feature": "wrap"
+      }
+    },
+    {
+      "name": "13_track_links",
+      "role": "K",
+      "label": "履带",
+      "score": 0.73,
+      "rule": "名称提示履带，大跨度低位壳体",
+      "review": true,
+      "why": [
+        "名称与几何高分结果不一致",
+        "跨越主体，检查混合表面",
+        "关键或容易混淆的材质",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "track_steel",
+        "feature": "track"
+      }
+    },
+    {
+      "name": "14_track_pads",
+      "role": "K",
+      "label": "履带",
+      "score": 0.73,
+      "rule": "名称提示履带，大跨度低位壳体",
+      "review": true,
+      "why": [
+        "名称与几何高分结果不一致",
+        "跨越主体，检查混合表面",
+        "关键或容易混淆的材质",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "track_steel",
+        "feature": "track"
+      }
+    },
+    {
+      "name": "15_loop",
+      "role": "?",
+      "label": "未判定",
+      "score": 0.21,
+      "rule": "多义组合，无法稳判",
+      "review": true,
+      "why": [
+        "形状不足以区分用途",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": null
+      }
+    },
+    {
+      "name": "16_hatches",
+      "role": "A",
+      "label": "副武器",
+      "score": 0.65,
+      "rule": "顶部前向武器形",
+      "review": true,
+      "why": [
+        "关键或容易混淆的材质",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "gunmetal"
+      }
+    },
+    {
+      "name": "17_pouch",
+      "role": "A",
+      "label": "副武器",
+      "score": 0.65,
+      "rule": "顶部前向武器形",
+      "review": true,
+      "why": [
+        "关键或容易混淆的材质",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "gunmetal"
+      }
+    },
+    {
+      "name": "18_belts",
+      "role": "A",
+      "label": "副武器",
+      "score": 0.65,
+      "rule": "顶部前向武器形",
+      "review": true,
+      "why": [
+        "关键或容易混淆的材质",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": "gunmetal"
+      }
+    },
+    {
+      "name": "19_shields",
+      "role": "?",
+      "label": "未判定",
+      "score": 0.21,
+      "rule": "多义组合，无法稳判",
+      "review": true,
+      "why": [
+        "跨越主体，检查混合表面",
+        "形状不足以区分用途",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": null
+      }
+    },
+    {
+      "name": "20_rails",
+      "role": "?",
+      "label": "未判定",
+      "score": 0.21,
+      "rule": "多义组合，无法稳判",
+      "review": true,
+      "why": [
+        "形状不足以区分用途",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": null
+      }
+    },
+    {
+      "name": "21_aerial",
+      "role": "Z",
+      "label": "天线",
+      "score": 0.83,
+      "rule": "名称提示天线，顶部复杂附件",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "gunmetal"
+      }
+    },
+    {
+      "name": "22_guard",
+      "role": "?",
+      "label": "未判定",
+      "score": 0.21,
+      "rule": "多义组合，无法稳判",
+      "review": true,
+      "why": [
+        "形状不足以区分用途",
+        "规则分低于 0.80"
+      ],
+      "spec": {
+        "material": null
+      }
+    },
+    {
+      "name": "wheel_R1",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    },
+    {
+      "name": "wheel_R2",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    },
+    {
+      "name": "wheel_R3",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    },
+    {
+      "name": "wheel_R4",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    },
+    {
+      "name": "wheel_R5",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    },
+    {
+      "name": "wheel_L1",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    },
+    {
+      "name": "wheel_L2",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    },
+    {
+      "name": "wheel_L3",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    },
+    {
+      "name": "wheel_L4",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    },
+    {
+      "name": "wheel_L5",
+      "role": "W",
+      "label": "负重轮",
+      "score": 0.96,
+      "rule": "名称提示负重轮，下排同径轮候选，核查横轴、轮圈与触地关系",
+      "review": false,
+      "why": [],
+      "spec": {
+        "material": "armor_steel",
+        "feature": "roadwheel",
+        "axis": "Y"
+      }
+    }
+  ]
+}

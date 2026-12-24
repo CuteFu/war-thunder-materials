@@ -1,0 +1,26 @@
+{
+  "id": "desert_dust",
+  "version": 1,
+  "label": "荒漠风沙",
+  "note": "偏黄细沙，迎风面与缝隙中的沉积量不同。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "dust_color": "#C4A475",
+  "mud_color": "#90704A",
+  "rust_color": "#895334",
+  "salt_color": "#C2B398",
+  "dust": 1.19,
+  "mud": 0.015,
+  "rain": 0,
+  "snow": 0,
+  "salt": 0,
+  "abrasive": 0.92,
+  "humid": 0.066,
+  "settling": 1.25,
+  "wind": [
+    0.84,
+    -0.5
+  ],
+  "splash_height": 1.22,
+  "grain_size": 0.72
+}

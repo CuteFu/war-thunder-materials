@@ -1,0 +1,24 @@
+{
+  "id": "cn_arid",
+  "version": 1,
+  "label": "中国 · 荒漠数码",
+  "note": "以浅砂岩和土褐为主的干旱地色系。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "cn",
+  "branch": "ground",
+  "era": "modern",
+  "scheme": "arid",
+  "colors": [
+    "#B59E76",
+    "#927756",
+    "#625440",
+    "#D1C19A"
+  ],
+  "mode": "digital",
+  "motif": 1.87,
+  "softness": 0.002,
+  "finish_offset": 0.033,
+  "aging": 0.84,
+  "primer": "#715441"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "uk_desert",
+  "version": 1,
+  "label": "英国 · 荒漠折线",
+  "note": "浅沙色、蓝灰与深灰形成硬边斜带。",
+  "source": "uk_history",
+  "confidence": "风格近似",
+  "operator": "uk",
+  "branch": "ground",
+  "era": "ww2",
+  "scheme": "arid",
+  "colors": [
+    "#BCAB7B",
+    "#6F8580",
+    "#484F48"
+  ],
+  "mode": "angular",
+  "motif": 2.27,
+  "softness": 0.004,
+  "finish_offset": 0.031,
+  "aging": 1.11,
+  "primer": "#80533E"
+}

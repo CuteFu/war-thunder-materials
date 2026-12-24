@@ -1,0 +1,21 @@
+{
+  "id": "jp_green",
+  "version": 1,
+  "label": "日本 · 灰绿",
+  "note": "灰度较高的橄榄绿。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "jp",
+  "branch": "ground",
+  "era": "cold_war",
+  "scheme": "green",
+  "colors": [
+    "#4D5948"
+  ],
+  "mode": "solid",
+  "motif": 1.7,
+  "softness": 0.021,
+  "finish_offset": -0.018,
+  "aging": 1.1,
+  "primer": "#705C47"
+}

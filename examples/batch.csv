@@ -1,0 +1,11 @@
+id,job,paint,environment,condition,seed,size,rays,threads
+01-woodland,surveyor/glb.json,us_woodland,temperate_dust,service,1042,512,8,3
+02-sand,surveyor/glb.json,us_sand,desert_dust,light,1042,512,8,3
+03-forest,surveyor/glb.json,ussr_service,wet_mud,heavy,1042,512,8,3
+04-digital,surveyor/glb.json,cn_digital,red_clay,service,1042,512,8,3
+05-snow,surveyor/glb.json,de_three,winter_snow,veteran,1042,512,8,3
+06-barely-used,surveyor/glb.json,uk_bronze,indoor,factory,1042,512,8,3
+07-salt,surveyor/glb.json,jp_two,coastal_salt,light,1042,512,8,3
+08-gray,surveyor/glb.json,generic_gray,urban,heavy,1042,512,8,3
+09-stripe,surveyor/glb.json,ussr_breakup,temperate_dust,heavy,1042,512,8,3
+10-clay,surveyor/glb.json,cn_field,red_clay,veteran,1042,512,8,3

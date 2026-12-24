@@ -1,0 +1,26 @@
+{
+  "id": "indoor",
+  "version": 1,
+  "label": "室内对照",
+  "note": "不增加气候沉积。保留车况决定的机械污迹和氧化。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "dust_color": "#716E64",
+  "mud_color": "#564E41",
+  "rust_color": "#854D2B",
+  "salt_color": "#BFB9A7",
+  "dust": 0,
+  "mud": 0,
+  "rain": 0,
+  "snow": 0,
+  "salt": 0,
+  "abrasive": 0,
+  "humid": 0.1,
+  "settling": 0,
+  "wind": [
+    0,
+    0
+  ],
+  "splash_height": 1.0,
+  "grain_size": 1.0
+}

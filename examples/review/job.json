@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "model": "../surveyor/surveyor.glb",
+  "up": "auto",
+  "units": "m",
+  "geometry_id": "e3f18135f24dfc1a6aee9996dfd1012b3ece35af3a69162e73b9aed16a38195a",
+  "decision": {
+    "route": "review",
+    "status": "pending",
+    "todo": [
+      "02_deck",
+      "03_hinges",
+      "04_sensor_pod",
+      "05_optics",
+      "06_filter",
+      "08_fasteners",
+      "09_lamp",
+      "10_marker",
+      "11_walkways",
+      "12_vents",
+      "13_track_links",
+      "14_track_pads",
+      "15_loop",
+      "16_hatches",
+      "17_pouch",
+      "18_belts",
+      "19_shields",
+      "20_rails",
+      "22_guard"
+    ],
+    "note": "初判只给建议，待助手或人工看图核对"
+  },
+  "paint": "generic_green",
+  "environment": "temperate_dust",
+  "condition": "service",
+  "size": 512,
+  "seed": 1042,
+  "parts": {
+    "01_tub": {
+      "material": "armor_steel"
+    },
+    "02_deck": {
+      "material": null
+    },
+    "03_hinges": {
+      "material": "cast_armor"
+    },
+    "04_sensor_pod": {
+      "material": "canvas",
+      "feature": "wrap"
+    },
+    "05_optics": {
+      "material": "optic",
+      "feature": "lens"
+    },
+    "06_filter": {
+      "material": "armor_steel"
+    },
+    "07_gaskets": {
+      "material": "cast_armor"
+    },
+    "08_fasteners": {
+      "material": null
+    },
+    "09_lamp": {
+      "material": "headlight",
+      "feature": "lens"
+    },
+    "10_marker": {
+      "material": "tow_cable"
+    },
+    "11_walkways": {
+      "material": null
+    },
+    "12_vents": {
+      "material": "canvas",
+      "feature": "wrap"
+    },
+    "13_track_links": {
+      "material": "track_steel",
+      "feature": "track"
+    },
+    "14_track_pads": {
+      "material": "track_steel",
+      "feature": "track"
+    },
+    "15_loop": {
+      "material": null
+    },
+    "16_hatches": {
+      "material": "gunmetal"
+    },
+    "17_pouch": {
+      "material": "gunmetal"
+    },
+    "18_belts": {
+      "material": "gunmetal"
+    },
+    "19_shields": {
+      "material": null
+    },
+    "20_rails": {
+      "material": null
+    },
+    "21_aerial": {
+      "material": "gunmetal"
+    },
+    "22_guard": {
+      "material": null
+    },
+    "wheel_R1": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    },
+    "wheel_R2": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    },
+    "wheel_R3": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    },
+    "wheel_R4": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    },
+    "wheel_R5": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    },
+    "wheel_L1": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    },
+    "wheel_L2": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    },
+    "wheel_L3": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    },
+    "wheel_L4": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    },
+    "wheel_L5": {
+      "material": "armor_steel",
+      "feature": "roadwheel",
+      "axis": "Y"
+    }
+  },
+  "vehicle": "tracked"
+}

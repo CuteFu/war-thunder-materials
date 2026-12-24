@@ -1,0 +1,24 @@
+{
+  "id": "cn_digital",
+  "version": 1,
+  "label": "中国 · 林地数码",
+  "note": "绿、黄绿、炭灰与浅卡其的方格图案。",
+  "source": "cn_modern",
+  "confidence": "风格近似",
+  "operator": "cn",
+  "branch": "ground",
+  "era": "modern",
+  "scheme": "woodland",
+  "colors": [
+    "#505F3E",
+    "#8A905C",
+    "#353D32",
+    "#B6AF82"
+  ],
+  "mode": "digital",
+  "motif": 1.84,
+  "softness": 0.002,
+  "finish_offset": 0.024,
+  "aging": 0.84,
+  "primer": "#69503B"
+}

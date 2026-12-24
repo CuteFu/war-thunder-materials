@@ -1,0 +1,23 @@
+{
+  "id": "bare_steel",
+  "version": 1,
+  "label": "裸钢",
+  "note": "销轴、擦亮的金属边和工具。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "alloy",
+  "finish": "fixed",
+  "color": "#73716C",
+  "under": "#AAA8A1",
+  "primer": "#634A39",
+  "rough": 0.415,
+  "metal": 0.806,
+  "grain": 0.72,
+  "variation": 0.95,
+  "wear": 0.9,
+  "soil": 0.72,
+  "wet": 0.69,
+  "rust": 0.85,
+  "under_metal": 0.91,
+  "alpha": 1.0
+}

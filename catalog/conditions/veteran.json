@@ -1,0 +1,14 @@
+{
+  "id": "veteran",
+  "version": 1,
+  "label": "长期露天",
+  "note": "较高褪色和锈蚀，适合长期露天装备。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "exposure": 1.49,
+  "damage": 1.98,
+  "dirt": 1.67,
+  "oxidation": 2.15,
+  "grease": 1.08,
+  "fade": 2.12
+}

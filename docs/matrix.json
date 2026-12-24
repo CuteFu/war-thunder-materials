@@ -1,0 +1,31 @@
+{
+  "fixture": "Paired 16 x 32 px vertical and horizontal test faces per material",
+  "engine": "cpu",
+  "catalog": {
+    "materials": 27,
+    "paints": 23,
+    "environments": 8,
+    "conditions": 5
+  },
+  "material_combinations": 24840,
+  "lighting_independent_passes": 920,
+  "unique_surface_sets": 920,
+  "protected_materials": 15,
+  "fixed_materials": 22,
+  "wear_mean_fraction": {
+    "factory": 0.00022,
+    "light": 0.00296,
+    "service": 0.006059,
+    "heavy": 0.01033,
+    "veteran": 0.013539
+  },
+  "checks": [
+    "all pixels covered",
+    "unit normals",
+    "no oxide on protected surfaces",
+    "fixed surfaces invariant across paint changes",
+    "wear stable across environments and paints",
+    "mean wear increases with condition damage"
+  ],
+  "time_s": 11.549
+}

@@ -1,0 +1,26 @@
+{
+  "id": "winter_snow",
+  "version": 1,
+  "label": "寒区积雪",
+  "note": "向上的表面覆雪，底部沾有融雪后的泥水。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "dust_color": "#958F80",
+  "mud_color": "#645C51",
+  "rust_color": "#784A32",
+  "salt_color": "#C8C8BC",
+  "dust": 0.28,
+  "mud": 0.57,
+  "rain": 0.31,
+  "snow": 1.33,
+  "salt": 0.08,
+  "abrasive": 0.11,
+  "humid": 0.56,
+  "settling": 0.83,
+  "wind": [
+    0.66,
+    0.38
+  ],
+  "splash_height": 0.78,
+  "grain_size": 1.11
+}

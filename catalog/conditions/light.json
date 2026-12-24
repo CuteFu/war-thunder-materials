@@ -1,0 +1,14 @@
+{
+  "id": "light",
+  "version": 1,
+  "label": "轻度使用",
+  "note": "边缘轻微磨亮。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "exposure": 0.55,
+  "damage": 0.53,
+  "dirt": 0.58,
+  "oxidation": 0.31,
+  "grease": 0.63,
+  "fade": 0.39
+}

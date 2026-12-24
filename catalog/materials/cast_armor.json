@@ -1,0 +1,23 @@
+{
+  "id": "cast_armor",
+  "version": 1,
+  "label": "铸造装甲漆",
+  "note": "粗糙的整体铸造表面。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "paint",
+  "finish": "steel",
+  "color": "#454F3E",
+  "under": "#827D76",
+  "primer": "#634A39",
+  "rough": 0.592,
+  "metal": 0.027,
+  "grain": 2.45,
+  "variation": 1.25,
+  "wear": 1.07,
+  "soil": 1.16,
+  "wet": 1.05,
+  "rust": 0.98,
+  "under_metal": 0.79,
+  "alpha": 1.0
+}

@@ -1,0 +1,23 @@
+{
+  "id": "canvas",
+  "version": 1,
+  "label": "橄榄色帆布",
+  "note": "工具袋、帆布卷的编织细节和褶皱。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "cloth",
+  "finish": "fixed",
+  "color": "#615E46",
+  "under": "#625F4C",
+  "primer": "#634A39",
+  "rough": 0.885,
+  "metal": 0,
+  "grain": 1.14,
+  "variation": 1.2,
+  "wear": 0.19,
+  "soil": 1.1,
+  "wet": 1.3,
+  "rust": 0,
+  "under_metal": 0,
+  "alpha": 1.0
+}

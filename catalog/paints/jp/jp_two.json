@@ -1,0 +1,22 @@
+{
+  "id": "jp_two",
+  "version": 1,
+  "label": "日本 · 绿褐双拼",
+  "note": "中等尺寸的绿褐相间斑块。",
+  "source": "jp_modern",
+  "confidence": "风格近似",
+  "operator": "jp",
+  "branch": "ground",
+  "era": "modern",
+  "scheme": "woodland",
+  "colors": [
+    "#45503B",
+    "#655340"
+  ],
+  "mode": "organic",
+  "motif": 1.4,
+  "softness": 0.009,
+  "finish_offset": 0.036,
+  "aging": 0.86,
+  "primer": "#67513D"
+}

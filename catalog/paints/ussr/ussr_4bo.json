@@ -1,0 +1,21 @@
+{
+  "id": "ussr_4bo",
+  "version": 1,
+  "label": "苏联 · 4БО 风格绿",
+  "note": "参考史料中的涂装名称。色值为目视近似。",
+  "source": "su_early",
+  "confidence": "风格近似",
+  "operator": "ussr",
+  "branch": "ground",
+  "era": "ww2",
+  "scheme": "green",
+  "colors": [
+    "#525E36"
+  ],
+  "mode": "solid",
+  "motif": 1.7,
+  "softness": 0.018,
+  "finish_offset": 0.051,
+  "aging": 1.19,
+  "primer": "#505934"
+}

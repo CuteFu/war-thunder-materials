@@ -1,0 +1,23 @@
+{
+  "id": "de_darkyellow",
+  "version": 1,
+  "label": "德国 · 暗黄与绿褐",
+  "note": "低饱和暗黄底上叠加绿褐曲线。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "de",
+  "branch": "ground",
+  "era": "ww2",
+  "scheme": "field",
+  "colors": [
+    "#AF9867",
+    "#53593A",
+    "#754F37"
+  ],
+  "mode": "stripe",
+  "motif": 1.45,
+  "softness": 0.063,
+  "finish_offset": 0.039,
+  "aging": 1.28,
+  "primer": "#814539"
+}

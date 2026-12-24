@@ -1,0 +1,14 @@
+{
+  "id": "heavy",
+  "version": 1,
+  "label": "重度使用",
+  "note": "磨损和油泥增加，较多底材外露。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "exposure": 1.32,
+  "damage": 1.58,
+  "dirt": 1.39,
+  "oxidation": 1.28,
+  "grease": 1.29,
+  "fade": 1.28
+}

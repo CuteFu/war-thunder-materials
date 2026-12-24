@@ -1,0 +1,23 @@
+{
+  "id": "rubber",
+  "version": 1,
+  "label": "橡胶",
+  "note": "轮胎、密封条和弹性减振件。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "rubber",
+  "finish": "fixed",
+  "color": "#282926",
+  "under": "#3C3D38",
+  "primer": "#634A39",
+  "rough": 0.819,
+  "metal": 0,
+  "grain": 0.76,
+  "variation": 0.72,
+  "wear": 0.4,
+  "soil": 1.16,
+  "wet": 1.22,
+  "rust": 0,
+  "under_metal": 0,
+  "alpha": 1.0
+}

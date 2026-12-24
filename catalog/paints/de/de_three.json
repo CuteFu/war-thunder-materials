@@ -1,0 +1,23 @@
+{
+  "id": "de_three",
+  "version": 1,
+  "label": "德国 · 林地三色",
+  "note": "短节距林地斑块，边缘较硬。",
+  "source": "de_modern",
+  "confidence": "风格近似",
+  "operator": "de",
+  "branch": "ground",
+  "era": "modern",
+  "scheme": "woodland",
+  "colors": [
+    "#46523C",
+    "#624638",
+    "#252625"
+  ],
+  "mode": "organic",
+  "motif": 1.31,
+  "softness": 0.009,
+  "finish_offset": 0.042,
+  "aging": 0.98,
+  "primer": "#654B39"
+}

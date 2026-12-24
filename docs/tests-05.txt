@@ -1,0 +1,47 @@
+test_bad_uv (test_engine.InputTests.test_bad_uv) ... ok
+test_glb_interleaved_and_mirror (test_engine.InputTests.test_glb_interleaved_and_mirror) ... ok
+test_incomplete_and_nonfinite_geometry (test_engine.InputTests.test_incomplete_and_nonfinite_geometry) ... ok
+test_invalid_config_values (test_engine.InputTests.test_invalid_config_values) ... ok
+test_job_geometry_pinning (test_engine.InputTests.test_job_geometry_pinning) ... ok
+test_json_duplicate_key (test_engine.InputTests.test_json_duplicate_key) ... ok
+test_manual_gate (test_engine.InputTests.test_manual_gate) ... ok
+test_missing_uv_and_bad_index (test_engine.InputTests.test_missing_uv_and_bad_index) ... ok
+test_obj_orientation_and_negative_indices (test_engine.InputTests.test_obj_orientation_and_negative_indices) ... ok
+test_scan_and_routes (test_engine.InputTests.test_scan_and_routes) ... ok
+test_two_encodings_same_positions (test_engine.InputTests.test_two_encodings_same_positions) ... ok
+test_atomic_failure (test_engine.OutputTests.test_atomic_failure) ... ok
+test_bc3_small_and_nonsquare (test_engine.OutputTests.test_bc3_small_and_nonsquare) ... ok
+test_explicit_binding_and_zip (test_engine.OutputTests.test_explicit_binding_and_zip) ... ok
+test_saved_multi_page_mapping (test_engine.OutputTests.test_saved_multi_page_mapping) ... ok
+test_write_read_no_clobber (test_engine.OutputTests.test_write_read_no_clobber) ... ok
+test_masks_outside_padding (test_engine.PhysicsTests.test_masks_outside_padding) ... ok
+test_new_paint_with_mud (test_engine.PhysicsTests.test_new_paint_with_mud) ... ok
+test_paint_and_weather_are_independent (test_engine.PhysicsTests.test_paint_and_weather_are_independent) ... ok
+test_partial_overrides_do_not_need_new_bake (test_engine.PhysicsTests.test_partial_overrides_do_not_need_new_bake) ... ok
+test_ray_engines (test_engine.PhysicsTests.test_ray_engines) ... ok
+test_same_look_all_thread_counts (test_engine.PhysicsTests.test_same_look_all_thread_counts) ... ok
+test_uv_overlap_across_and_within_parts (test_engine.PhysicsTests.test_uv_overlap_across_and_within_parts) ... ok
+test_visible_but_not_nearby_plate (test_engine.PhysicsTests.test_visible_but_not_nearby_plate) ... ok
+test_erosion_and_waterline (test_workflow.Features.test_erosion_and_waterline) ... ok
+test_anonymous_geometry_only (test_workflow.PrepareTests.test_anonymous_geometry_only) ... ok
+test_blank_blender_bridge (test_workflow.PrepareTests.test_blank_blender_bridge) ... ok
+test_frozen_blender_copy (test_workflow.PrepareTests.test_frozen_blender_copy) ... ok
+test_missing_uv_needs_explicit_opt_in (test_workflow.PrepareTests.test_missing_uv_needs_explicit_opt_in) ... ok
+test_split_disconnected (test_workflow.PrepareTests.test_split_disconnected) ... ok
+test_empty_optional_backend_falls_back (test_workflow.QueueTests.test_empty_optional_backend_falls_back) ... ok
+test_folder_with_sidecar_and_malformed_input (test_workflow.QueueTests.test_folder_with_sidecar_and_malformed_input) ... ok
+test_interrupt_and_corrupt_row (test_workflow.QueueTests.test_interrupt_and_corrupt_row) ... ok
+test_non_square_and_budget (test_workflow.QueueTests.test_non_square_and_budget) ... ok
+test_one_review_and_cache_for_two_looks (test_workflow.QueueTests.test_one_review_and_cache_for_two_looks) ... ok
+test_ai_route_needs_actual_material (test_workflow.ReviewTests.test_ai_route_needs_actual_material) ... ok
+test_anonymous_ignores_aliases (test_workflow.ReviewTests.test_anonymous_ignores_aliases) ... ok
+test_change_a_region_then_remove_it (test_workflow.ReviewTests.test_change_a_region_then_remove_it) ... ok
+test_default_proposes_but_never_signs (test_workflow.ReviewTests.test_default_proposes_but_never_signs) ... ok
+test_mapping_preserves_confirmation (test_workflow.ReviewTests.test_mapping_preserves_confirmation) ... ok
+test_partial_review_and_geometry_binding (test_workflow.ReviewTests.test_partial_review_and_geometry_binding) ... ok
+test_single_mesh_and_wrong_wheel_axes_need_review (test_workflow.ReviewTests.test_single_mesh_and_wrong_wheel_axes_need_review) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 18.123s
+
+OK

@@ -1,0 +1,26 @@
+{
+  "id": "coastal_salt",
+  "version": 1,
+  "label": "沿海盐雾",
+  "note": "突出浅色盐痕和暴露钢材的锈点。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "dust_color": "#A39D86",
+  "mud_color": "#6F604E",
+  "rust_color": "#95512D",
+  "salt_color": "#D4D0B8",
+  "dust": 0.33,
+  "mud": 0.19,
+  "rain": 0.66,
+  "snow": 0,
+  "salt": 0.89,
+  "abrasive": 0.42,
+  "humid": 0.97,
+  "settling": 0.92,
+  "wind": [
+    -0.55,
+    0.75
+  ],
+  "splash_height": 1.06,
+  "grain_size": 0.74
+}

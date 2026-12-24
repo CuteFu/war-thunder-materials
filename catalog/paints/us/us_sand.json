@@ -1,0 +1,21 @@
+{
+  "id": "us_sand",
+  "version": 1,
+  "label": "美军 · 浅沙色",
+  "note": "浅暖沙色，适合独立叠加沙尘环境。",
+  "source": "us_modern",
+  "confidence": "风格近似",
+  "operator": "us",
+  "branch": "ground",
+  "era": "modern",
+  "scheme": "sand",
+  "colors": [
+    "#B8A37B"
+  ],
+  "mode": "solid",
+  "motif": 1.65,
+  "softness": 0.015,
+  "finish_offset": 0.023,
+  "aging": 0.71,
+  "primer": "#6B5442"
+}

@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "origin": "us",
+  "operator": "us",
+  "era": "modern",
+  "vehicle": "tracked",
+  "pages": {
+    "hull": {
+      "size": [
+        2048,
+        2048
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "lamp": {
+      "size": [
+        256,
+        256
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "skirts": {
+      "size": [
+        1024,
+        1024
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "guard": {
+      "size": [
+        256,
+        128
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "turret": {
+      "size": [
+        2048,
+        2048
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "roll": {
+      "size": [
+        1024,
+        1024
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "can": {
+      "size": [
+        512,
+        512
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "pack": {
+      "size": [
+        512,
+        512
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "mount": {
+      "size": [
+        512,
+        256
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "m240": {
+      "size": [
+        512,
+        512
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "box": {
+      "size": [
+        512,
+        256
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "belt_762": {
+      "size": [
+        512,
+        64
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "m2hb": {
+      "size": [
+        512,
+        512
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "belt_50": {
+      "size": [
+        256,
+        128
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "gun": {
+      "size": [
+        1024,
+        512
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "apu": {
+      "size": [
+        1024,
+        1024
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    },
+    "track": {
+      "size": [
+        512,
+        512
+      ],
+      "overlap": "priority",
+      "gutter": 8
+    }
+  },
+  "paint": "us_olive",
+  "environment": "temperate_dust",
+  "condition": "service",
+  "rays": 192,
+  "seed": 1042,
+  "engine": "auto",
+  "threads": 16
+}

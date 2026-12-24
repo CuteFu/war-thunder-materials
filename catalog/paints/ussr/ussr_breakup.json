@@ -1,0 +1,22 @@
+{
+  "id": "ussr_breakup",
+  "version": 1,
+  "label": "苏联 · 双色破形",
+  "note": "宽曲线破形斑带。",
+  "source": "su_pattern",
+  "confidence": "风格近似",
+  "operator": "ussr",
+  "branch": "ground",
+  "era": "ww2",
+  "scheme": "woodland",
+  "colors": [
+    "#515F39",
+    "#796242"
+  ],
+  "mode": "stripe",
+  "motif": 1.45,
+  "softness": 0.025,
+  "finish_offset": 0.038,
+  "aging": 1.21,
+  "primer": "#674435"
+}

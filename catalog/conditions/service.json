@@ -1,0 +1,14 @@
+{
+  "id": "service",
+  "version": 1,
+  "label": "日常服役",
+  "note": "常态机械磨损和环境沉积。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "exposure": 1,
+  "damage": 1,
+  "dirt": 1,
+  "oxidation": 0.72,
+  "grease": 1,
+  "fade": 0.73
+}

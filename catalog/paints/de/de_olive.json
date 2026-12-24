@@ -1,0 +1,21 @@
+{
+  "id": "de_olive",
+  "version": 1,
+  "label": "德国 · 灰橄榄",
+  "note": "偏灰的冷战时期单色方案。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "de",
+  "branch": "ground",
+  "era": "cold_war",
+  "scheme": "olive",
+  "colors": [
+    "#505345"
+  ],
+  "mode": "solid",
+  "motif": 1.69,
+  "softness": 0.018,
+  "finish_offset": 0.014,
+  "aging": 1.04,
+  "primer": "#744936"
+}

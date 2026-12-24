@@ -1,0 +1,52 @@
+{
+  "studio": {
+    "label": "自主制作",
+    "url": "",
+    "scope": "由作者设计的表面参数与噪声规则。无外部贴图。"
+  },
+  "us_modern": {
+    "label": "美国陆军 TACOM · 车辆维护涂料资料",
+    "url": "https://tacom.army.mil/docs/default-source/default-document-library/20-paint-formula.pdf#page=1",
+    "scope": "参考军用涂料类别。具体色值、光泽和图案为独立设计。"
+  },
+  "us_early": {
+    "label": "美国陆军运输博物馆 · TM 9-802",
+    "url": "https://transportation.army.mil/museum/docs/TM9-802-Declassified.pdf#page=80",
+    "scope": "历史装备漆面背景。无实物采样。"
+  },
+  "su_early": {
+    "label": "T-34 档案 · 第 183 厂 1940 年报告",
+    "url": "https://t34inform.ru/doc/1941-01-20_VP183_Report-1940.html",
+    "scope": "档案涉及 4БО 的使用。预设没有还原实际配方。"
+  },
+  "su_pattern": {
+    "label": "T-34 档案 · 1941 年伪装文件",
+    "url": "https://t34inform.ru/doc/1941-05-16_GVIU-432068c_Cam.html",
+    "scope": "用作图案取向参考。图形由程序重建。"
+  },
+  "de_modern": {
+    "label": "德国联邦国防军 · 装甲部队",
+    "url": "https://www.bundeswehr.de/de/organisation/heer/truppengattungen/panzertruppen",
+    "scope": "装甲车辆外观参考。没有采集标准色卡。"
+  },
+  "cn_modern": {
+    "label": "中国军网 · 99A 坦克图集",
+    "url": "https://www.81.cn/xxqj_207719/tsysb_207739/qjjxs/9901230.html",
+    "scope": "现代陆战装备外观参考。没有复用图像或测定涂料。"
+  },
+  "uk_history": {
+    "label": "英国坦克博物馆 · 伪装",
+    "url": "https://tankmuseum.org/camouflage/",
+    "scope": "博物馆涂装题材参考。角形分色使用生成规则。"
+  },
+  "uk_modern": {
+    "label": "英国陆军 · Soldier 训练影像",
+    "url": "https://soldier.army.mod.uk/media/m3yeoisu/june_2025.pdf#page=40",
+    "scope": "当代车辆外观参考。双拼比例为设计取值。"
+  },
+  "jp_modern": {
+    "label": "日本陆上自卫队 · 车辆装备",
+    "url": "https://www.mod.go.jp/gsdf/equipment/ve/",
+    "scope": "车辆外观参考。图案为自主设计。"
+  }
+}

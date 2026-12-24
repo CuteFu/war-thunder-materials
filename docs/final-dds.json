@@ -1,0 +1,1309 @@
+{
+  "comparison": "V1 vs general engine · mip 0 absolute difference in byte space",
+  "matching_layout": 62,
+  "byte_equal": 0,
+  "files": [
+    {
+      "binding": "bag_a_ao*",
+      "source": "fo_pack_ao.dds",
+      "result": "mt_pack_ao.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "e44983b99943f308a43cbc40dd53a6b04272dcb44858b575f1cff325c374c6bc",
+      "sha256_after": "e5c72ac3128aed36c2796322aa0d98cdb632205c256e9e604041ad19a2396f03",
+      "mae_rgba": [
+        58.22914,
+        57.38465,
+        58.20243,
+        0.0
+      ],
+      "changed_px": 258868
+    },
+    {
+      "binding": "bag_a_c*",
+      "source": "fo_pack_c.dds",
+      "result": "mt_pack_c.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "aac3fea74af5cf7c28d7fbf730d99b10f71fb073644ad4bae028e25fd5b1b060",
+      "sha256_after": "3e2eb07158a699700ce0dd9f0fcfa2ac0a168f4ef079c2ffa8b1c8c4a13b8c26",
+      "mae_rgba": [
+        27.99748,
+        28.05207,
+        22.17704,
+        0.0
+      ],
+      "changed_px": 260547
+    },
+    {
+      "binding": "bag_a_n*",
+      "source": "fo_pack_n.dds",
+      "result": "mt_pack_n.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "76b4eda846b02dcb77b74e568c15d035f0bafca2f8b6265cf06726c7627e0051",
+      "sha256_after": "86137e83ed7abf49d1ed20ed39e8cf61bd642e88d35bc3c9bd6f6be2c054cb48",
+      "mae_rgba": [
+        32.40686,
+        7.3701,
+        7.45605,
+        6.292
+      ],
+      "changed_px": 262119
+    },
+    {
+      "binding": "bag_roll_b_ao*",
+      "source": "fo_roll_ao.dds",
+      "result": "mt_roll_ao.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "ac230aa9e2c52c0b6730938679be1aa5f2ba16b7598c04be0421f4cb8576cc9c",
+      "sha256_after": "256f89846c6f8624cf585d92d1f840764db89d94350ca6aebd03f2e387ffe19d",
+      "mae_rgba": [
+        58.72846,
+        57.35125,
+        58.49754,
+        0.0
+      ],
+      "changed_px": 1038060
+    },
+    {
+      "binding": "bag_roll_b_c*",
+      "source": "fo_roll_c.dds",
+      "result": "mt_roll_c.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "ad17d94fe098aa20ea5bc97e69a30e3c84d73bacdbc6b3509d207c7d4e7bcaf9",
+      "sha256_after": "ad647c9954ea760fd21edb652bedc23996be4e578cbcc1bde63cdb017936ee5f",
+      "mae_rgba": [
+        24.33273,
+        24.27511,
+        18.04735,
+        0.0
+      ],
+      "changed_px": 1044466
+    },
+    {
+      "binding": "bag_roll_b_n*",
+      "source": "fo_roll_n.dds",
+      "result": "mt_roll_n.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "fe57b913b1680751156b008547adf561b92c56e674c7320cd2a96be79204ffd6",
+      "sha256_after": "138426649237a08f2a74feaa26f9708557cddcb19a6e7eada853e656f60f739e",
+      "mae_rgba": [
+        30.05877,
+        9.79673,
+        1.36957,
+        9.47836
+      ],
+      "changed_px": 1048528
+    },
+    {
+      "binding": "ger_camo_inside_elfebein*",
+      "source": "fo_inner.dds",
+      "result": "mt_inner.dds",
+      "size": [
+        128,
+        128
+      ],
+      "levels": 8,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "96523d0d8703ba8b3fc8473c28df7ffc333f6eb5205720671c4e0ad45b894af6",
+      "sha256_after": "cf2ee9c90d6d7600f443aaf6fea5ebb4028b996c72ca7156450a125b76e1bc2b",
+      "mae_rgba": [
+        6.85693,
+        6.69513,
+        3.54028,
+        0.0
+      ],
+      "changed_px": 16384
+    },
+    {
+      "binding": "headlight_glass_c*",
+      "source": "fo_lamp_c.dds",
+      "result": "mt_lamp_c.dds",
+      "size": [
+        256,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "f6f45ff4375643463f3f501bee52bc53f1c71a870b54a597aa806b43b7208642",
+      "sha256_after": "ba2af684e8128ceea063293bf670ed2a7f413a1203895b55fff274996efc1525",
+      "mae_rgba": [
+        108.13255,
+        113.55518,
+        109.7453,
+        130.9375
+      ],
+      "changed_px": 65536
+    },
+    {
+      "binding": "headlight_glass_n*",
+      "source": "fo_lamp_n.dds",
+      "result": "mt_lamp_n.dds",
+      "size": [
+        256,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "aa2cbaa5b00ec7d657a8169e9723ff920c7197786292aedf714a48dc8d97cc0e",
+      "sha256_after": "ec1c6607ef864aba2a4a67e3ef714cf2bc7e87cab61560104ac663cdbeb71bee",
+      "mae_rgba": [
+        104.74498,
+        11.41597,
+        107.173,
+        12.64232
+      ],
+      "changed_px": 65536
+    },
+    {
+      "binding": "m1a1_abrams_ammo_box_ao*",
+      "source": "fo_box_ao.dds",
+      "result": "mt_box_ao.dds",
+      "size": [
+        512,
+        256
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "0f7d7fcad34526f01b445103a1d72be7d362f24f70864e690c1ced59e0b9b3fd",
+      "sha256_after": "6b35b687a7af03265462339fca7ffdc967a026b8810bdbe2bfdd2206436accd2",
+      "mae_rgba": [
+        9.33716,
+        8.92002,
+        9.64265,
+        0.0
+      ],
+      "changed_px": 119244
+    },
+    {
+      "binding": "m1a1_abrams_ammo_box_c*",
+      "source": "fo_box_c.dds",
+      "result": "mt_box_c.dds",
+      "size": [
+        512,
+        256
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "e1d769ad451445f566a3c07a28a5ca28c1a8696b02c3ce5c20f5c3e9c23f72bf",
+      "sha256_after": "4cb33bbae0ac5d6e150a0e1773e90033038f3246898d6a4e864197979049f5e7",
+      "mae_rgba": [
+        16.01374,
+        11.69445,
+        17.08334,
+        0.0
+      ],
+      "changed_px": 130919
+    },
+    {
+      "binding": "m1a1_abrams_ammo_box_n*",
+      "source": "fo_box_n.dds",
+      "result": "mt_box_n.dds",
+      "size": [
+        512,
+        256
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "18c19fcc3a0c589b4cf716fbf7f8d08418f0d94e2c243906b5e20355964405cb",
+      "sha256_after": "f9c9f084acb4296b2bf3b13ffa5b746d4095a2bd4eaa1415c2abd89831998fee",
+      "mae_rgba": [
+        14.88557,
+        5.8004,
+        24.36218,
+        4.91877
+      ],
+      "changed_px": 131015
+    },
+    {
+      "binding": "m1a1_abrams_body_add_ao*",
+      "source": "fo_skirts_ao.dds",
+      "result": "mt_skirts_ao.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "6bfd779682d2a16b1456b10f79a1ec135f669f23f8e65f4ff131d25e38f09b00",
+      "sha256_after": "6786071a1679bdddfcbd2091d25c990b5f44a95520ba3656937e229f3bdb41b0",
+      "mae_rgba": [
+        4.41772,
+        4.20816,
+        4.4608,
+        0.0
+      ],
+      "changed_px": 387417
+    },
+    {
+      "binding": "m1a1_abrams_body_add_c*",
+      "source": "fo_skirts_c.dds",
+      "result": "mt_skirts_c.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "9d83c80027518997c9046613ed68609aa82f6dabde6c1e708cf4d03ad451deab",
+      "sha256_after": "ec676fac4081680de7bc4e683214b313671c441f663ac36031d8ea383ce11d3d",
+      "mae_rgba": [
+        12.80906,
+        10.85348,
+        11.45044,
+        0.0
+      ],
+      "changed_px": 1030171
+    },
+    {
+      "binding": "m1a1_abrams_body_add_n*",
+      "source": "fo_skirts_n.dds",
+      "result": "mt_skirts_n.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "d3b83f624f8c325af6ffab656f83686e565e5497451be71d473ee2a5a60fab40",
+      "sha256_after": "9ccb8586ddc12d86cdce948fa97dd41d4b3312e2b3fc04056145223b677a00db",
+      "mae_rgba": [
+        15.45109,
+        4.89028,
+        20.19736,
+        2.80237
+      ],
+      "changed_px": 1048000
+    },
+    {
+      "binding": "m1a1_abrams_body_ao*",
+      "source": "fo_hull_ao.dds",
+      "result": "mt_hull_ao.dds",
+      "size": [
+        2048,
+        2048
+      ],
+      "levels": 12,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "68b03d1473254c678bfb733f4e8fb42ace69aa274d6a2b06d61e5f7ee9709658",
+      "sha256_after": "545fbbb01e10f6d509164e0679dd9d9e4880d5de8b496d72b8a85c4ba61984d9",
+      "mae_rgba": [
+        14.28019,
+        14.01909,
+        14.3699,
+        0.0
+      ],
+      "changed_px": 3367205
+    },
+    {
+      "binding": "m1a1_abrams_body_c*",
+      "source": "fo_hull_c.dds",
+      "result": "mt_hull_c.dds",
+      "size": [
+        2048,
+        2048
+      ],
+      "levels": 12,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "97aded00b4c4c64be0b80025d877b2400ffff322a1afaaa38152b61a11b1e4d1",
+      "sha256_after": "94d0c0323580c3d0e10240ce59a797a0450e2d5472543d8e27de9c2c0883fd9c",
+      "mae_rgba": [
+        15.1453,
+        12.83793,
+        12.80731,
+        0.02361
+      ],
+      "changed_px": 4150331
+    },
+    {
+      "binding": "m1a1_abrams_body_n*",
+      "source": "fo_hull_n.dds",
+      "result": "mt_hull_n.dds",
+      "size": [
+        2048,
+        2048
+      ],
+      "levels": 12,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "ac7afc7a2a5dd216f180c34302600d12ec66470e71f8b569de0d94bf558ee3ef",
+      "sha256_after": "802496dde333e158d79f5ac070e678749ea2f210d913de88422d8d77649f60c3",
+      "mae_rgba": [
+        17.30995,
+        5.42345,
+        19.3206,
+        3.91232
+      ],
+      "changed_px": 4190302
+    },
+    {
+      "binding": "m1a1_aim_abrams_ao*",
+      "source": "fo_apu_ao.dds",
+      "result": "mt_apu_ao.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "675cd34e11d2873f891864597b754175e5ff9bc6d002447e150e83f204e65072",
+      "sha256_after": "2363182682bd8ebd84f778b0c314602cb6ef1d9dd88006334fd1488ac459400e",
+      "mae_rgba": [
+        87.54559,
+        87.16867,
+        86.69939,
+        0.0
+      ],
+      "changed_px": 986075
+    },
+    {
+      "binding": "m1a1_aim_abrams_c*",
+      "source": "fo_apu_c.dds",
+      "result": "mt_apu_c.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "f62c253ea36ebebab12a095b19daac9ed06a19a350bebcfd1ea5c72c00640c89",
+      "sha256_after": "18cf2bc893c25f877bc5aa92edf7e730a6351804f9e95f36a6c4f55efc5e4ba7",
+      "mae_rgba": [
+        41.86281,
+        42.54305,
+        36.37441,
+        0.0
+      ],
+      "changed_px": 1046501
+    },
+    {
+      "binding": "m1a1_aim_abrams_n*",
+      "source": "fo_apu_n.dds",
+      "result": "mt_apu_n.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "622c8b107885c4e9e1cd7102d7ca8491f99e29a8c46554742e614b24a49f34cf",
+      "sha256_after": "d1d1d65be94a2b9880da38701236ad5abeaaa572ea8e7604c6919f111ae80e8b",
+      "mae_rgba": [
+        37.4493,
+        13.49531,
+        18.19521,
+        12.42853
+      ],
+      "changed_px": 1048114
+    },
+    {
+      "binding": "m1a2_abrams_body_add_ao*",
+      "source": "fo_guard_ao.dds",
+      "result": "mt_guard_ao.dds",
+      "size": [
+        256,
+        128
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "55b2017d33dbff997b35868dfc1b872354edc6d66360a598d3a26f64393c3255",
+      "sha256_after": "ec7a3a1e5b5521aedc13bf5f13a93f65a7bdb29d65085e4d5e9ac78da6550e69",
+      "mae_rgba": [
+        43.90018,
+        43.5314,
+        43.78555,
+        0.0
+      ],
+      "changed_px": 30979
+    },
+    {
+      "binding": "m1a2_abrams_body_add_c*",
+      "source": "fo_guard_c.dds",
+      "result": "mt_guard_c.dds",
+      "size": [
+        256,
+        128
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "974547e26676070cc8412a2c6d1a28430a540005286c40cd91ae7ec86c76aba9",
+      "sha256_after": "f73d9ca75d77ecb36665e963460a4ade72713c03c5ecc9bc9bd502aa73ce215a",
+      "mae_rgba": [
+        34.90143,
+        31.09262,
+        28.26984,
+        0.0
+      ],
+      "changed_px": 32580
+    },
+    {
+      "binding": "m1a2_abrams_body_add_n*",
+      "source": "fo_guard_n.dds",
+      "result": "mt_guard_n.dds",
+      "size": [
+        256,
+        128
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "063e5fbf9baa87fad4856b31e3f0000863f65539544003407e47e226d3e31d44",
+      "sha256_after": "16ffe97780bd95da4afde4bf34507507ffd44a478dc38e88b82d848cffde467e",
+      "mae_rgba": [
+        28.76105,
+        8.60205,
+        34.75797,
+        6.3696
+      ],
+      "changed_px": 32755
+    },
+    {
+      "binding": "m1a2_abrams_gun_ao*",
+      "source": "fo_gun_ao.dds",
+      "result": "mt_gun_ao.dds",
+      "size": [
+        1024,
+        512
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "326ee34f2da83af61096f54d8d8f6cc1bc1bd1e8dd938c030a02e820b5c5815e",
+      "sha256_after": "eb3b247460a28179de770f69e1edb58f018a083a809679cbf500ab4bab250ef9",
+      "mae_rgba": [
+        12.47092,
+        12.25237,
+        12.51802,
+        0.0
+      ],
+      "changed_px": 346799
+    },
+    {
+      "binding": "m1a2_abrams_gun_c*",
+      "source": "fo_gun_c.dds",
+      "result": "mt_gun_c.dds",
+      "size": [
+        1024,
+        512
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "770081031e135efa00f0769be6b53f351da91a04ca8fef8618921750eabaa3ab",
+      "sha256_after": "2d81ab5aca4a9a82aeffae897cf11c5978570ac56ff3ed81f124a471e8f6e113",
+      "mae_rgba": [
+        14.72854,
+        12.43625,
+        12.64583,
+        0.0
+      ],
+      "changed_px": 518799
+    },
+    {
+      "binding": "m1a2_abrams_gun_n*",
+      "source": "fo_gun_n.dds",
+      "result": "mt_gun_n.dds",
+      "size": [
+        1024,
+        512
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "21b0d874b320a62dfa1e09e814cc4376baf13bae9062b4b04f732a2c16dd268e",
+      "sha256_after": "c44752d9fa988f6bd720f7b6168b15c443862765033116fa80515d95f72a3fa6",
+      "mae_rgba": [
+        14.42831,
+        4.73514,
+        16.70488,
+        3.40648
+      ],
+      "changed_px": 523695
+    },
+    {
+      "binding": "m1a2_abrams_turret_ao*",
+      "source": "fo_turret_ao.dds",
+      "result": "mt_turret_ao.dds",
+      "size": [
+        2048,
+        2048
+      ],
+      "levels": 12,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "550ed235f17392cf71e924c8942f632be6d128e0fe545e6d1ec6c23d57d4f0a6",
+      "sha256_after": "8ca95d9461281ccabec9374ade3d47b06274b2681111cbcaf2ff1cb55cf28548",
+      "mae_rgba": [
+        19.02125,
+        18.78893,
+        19.08459,
+        0.0
+      ],
+      "changed_px": 3561899
+    },
+    {
+      "binding": "m1a2_abrams_turret_c*",
+      "source": "fo_turret_c.dds",
+      "result": "mt_turret_c.dds",
+      "size": [
+        2048,
+        2048
+      ],
+      "levels": 12,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "0bd7f260438ce873f405e782c1352c72d41cbd879cfeb5b9a782ebddddeb69da",
+      "sha256_after": "76036726ba3c9f5b6a8d70ecd4210f64102672521828ccb71fb6a21992479c6a",
+      "mae_rgba": [
+        18.41666,
+        15.7585,
+        15.70702,
+        0.0
+      ],
+      "changed_px": 4159890
+    },
+    {
+      "binding": "m1a2_abrams_turret_n*",
+      "source": "fo_turret_n.dds",
+      "result": "mt_turret_n.dds",
+      "size": [
+        2048,
+        2048
+      ],
+      "levels": 12,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "6c5f227528694f55380f6077061f0d36b71e3fef84ddf514237ebcc7e0713482",
+      "sha256_after": "04ffbf48b62bd1370a922d66ffd7b70b364622453ab16fe3cd772018b908d067",
+      "mae_rgba": [
+        18.38659,
+        6.64754,
+        23.12038,
+        5.00752
+      ],
+      "changed_px": 4189238
+    },
+    {
+      "binding": "mg_browning_m1919a4_ammo_ao*",
+      "source": "fo_belt_762_ao.dds",
+      "result": "mt_belt_762_ao.dds",
+      "size": [
+        512,
+        64
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "5eca25da50b4b56ec7024eee9211b94ca8f8e8b010b65a5691718fb307758b01",
+      "sha256_after": "6e304c3a78fb742841429c33ea9cb49e866034946916bba17947e9082bfa8016",
+      "mae_rgba": [
+        69.05118,
+        69.10941,
+        68.5896,
+        0.0
+      ],
+      "changed_px": 32738
+    },
+    {
+      "binding": "mg_browning_m1919a4_ammo_c*",
+      "source": "fo_belt_762_c.dds",
+      "result": "mt_belt_762_c.dds",
+      "size": [
+        512,
+        64
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "6d5eb8c0c60c66d4f2c52e32c3de3870b23d4cb46acee7d8c449684cc993a072",
+      "sha256_after": "157e3d6587e1f13fbf863b5c91ed8bcef1e838bf3977a4fde34082b19a46df22",
+      "mae_rgba": [
+        77.54962,
+        59.53601,
+        37.59583,
+        119.0799
+      ],
+      "changed_px": 32768
+    },
+    {
+      "binding": "mg_browning_m1919a4_ammo_n*",
+      "source": "fo_belt_762_n.dds",
+      "result": "mt_belt_762_n.dds",
+      "size": [
+        512,
+        64
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "064d417a47940fb42ac173fa44ef54fd2d17332b67d26bc186cdecdd4dd8b05c",
+      "sha256_after": "c5c5e52330e444b170fc813c20c1ab7178fe145c1e623557fe55e4ab006c7920",
+      "mae_rgba": [
+        42.50171,
+        14.51303,
+        115.7674,
+        9.42392
+      ],
+      "changed_px": 32768
+    },
+    {
+      "binding": "mg_browning_m2hb_ammo_ao*",
+      "source": "fo_belt_50_ao.dds",
+      "result": "mt_belt_50_ao.dds",
+      "size": [
+        256,
+        128
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "f50e1dc31133517f71942ea3252837347acd2d4aa7c30c763a4bee29e3dac7fc",
+      "sha256_after": "d2a2673f5806310a5e3fb53b6c449c77ae9dc26c3b43c25ac5fbedd055a4cf40",
+      "mae_rgba": [
+        99.28299,
+        98.41336,
+        97.56406,
+        0.0
+      ],
+      "changed_px": 32403
+    },
+    {
+      "binding": "mg_browning_m2hb_ammo_c*",
+      "source": "fo_belt_50_c.dds",
+      "result": "mt_belt_50_c.dds",
+      "size": [
+        256,
+        128
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "f3a34934b8d04eeefadb4a88e280f7187651defaceac420adae9ce1faf20c999",
+      "sha256_after": "d2e88923f8d8e9a3a070cd15e40c9f3c651821feb635f818b21b962b51127dff",
+      "mae_rgba": [
+        54.50037,
+        43.87405,
+        33.10959,
+        101.95953
+      ],
+      "changed_px": 32747
+    },
+    {
+      "binding": "mg_browning_m2hb_ammo_n*",
+      "source": "fo_belt_50_n.dds",
+      "result": "mt_belt_50_n.dds",
+      "size": [
+        256,
+        128
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "482d1d7296c395fa020e3b690249966b8fb2a6b41a4d6d58ac6f46d109cd4936",
+      "sha256_after": "90510020960dcbdee6b91c52117592345567b116fd8d0ebbf2b2c92ecbdb89d4",
+      "mae_rgba": [
+        36.2319,
+        12.177,
+        101.44229,
+        12.52631
+      ],
+      "changed_px": 32765
+    },
+    {
+      "binding": "mg_browning_m2hb_ao*",
+      "source": "fo_m2hb_ao.dds",
+      "result": "mt_m2hb_ao.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "9d637de73b67ed799376b6d9b674c32058e4905f92f5b76b6681577837aa4762",
+      "sha256_after": "b868ae5bb17c33fc1c7a6c0cf0dbc1ed2096a0861045d0c160937e57cbdd9327",
+      "mae_rgba": [
+        20.41247,
+        20.42972,
+        20.61039,
+        0.0
+      ],
+      "changed_px": 226154
+    },
+    {
+      "binding": "mg_browning_m2hb_c*",
+      "source": "fo_m2hb_c.dds",
+      "result": "mt_m2hb_c.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "544631b958e54d741a470ca4247feedab9ec4e6b8d346fb02bcb2650e942206c",
+      "sha256_after": "cad035bb5475d013d8446f85309deea15305b04b897c57f10e84ec3a6522414e",
+      "mae_rgba": [
+        9.27661,
+        10.7701,
+        11.11,
+        3.5194
+      ],
+      "changed_px": 260850
+    },
+    {
+      "binding": "mg_browning_m2hb_n*",
+      "source": "fo_m2hb_n.dds",
+      "result": "mt_m2hb_n.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "3a56d83fe833ce2e36bfddf27e8814502c412ace6ce2cdc10453be4c18977f6d",
+      "sha256_after": "333bc65750891503bc9dfcf6e1dab94d6a2550f0d5e5d4572189977154a55589",
+      "mae_rgba": [
+        8.77944,
+        3.74076,
+        43.97681,
+        2.64629
+      ],
+      "changed_px": 262091
+    },
+    {
+      "binding": "mg_m240_c*",
+      "source": "fo_m240_c.dds",
+      "result": "mt_m240_c.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "fdb1eb2b640e6a5672990862350bb16efeaefb990a213866d8494a3613d3c84b",
+      "sha256_after": "ab6646f51922574fef9675c6a7ec69025fd157a4311059da9280db25def350b7",
+      "mae_rgba": [
+        11.03882,
+        13.65781,
+        14.20554,
+        0.0
+      ],
+      "changed_px": 261576
+    },
+    {
+      "binding": "mg_m240_n*",
+      "source": "fo_m240_n.dds",
+      "result": "mt_m240_n.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "0ef2d32d7c289e7e50e0a5f37691f41f2299c1f3d37c31ef9bdc56d8232d1749",
+      "sha256_after": "5f0dabfaeee123d15ef6f0600cc966f198d6d47791e470d4d4dbee33a995fb74",
+      "mae_rgba": [
+        9.29496,
+        5.36616,
+        58.1284,
+        4.04646
+      ],
+      "changed_px": 262143
+    },
+    {
+      "binding": "mg_mount_m1a2_abrams_ao*",
+      "source": "fo_mount_ao.dds",
+      "result": "mt_mount_ao.dds",
+      "size": [
+        512,
+        256
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "eecd00de773aa3553773db9237a3298f1d2673280e485569ed2a75e00bf9e08c",
+      "sha256_after": "944d5346484e0811a1ecc1485442bf85095ea40cfea90deee7c92f53a5486eb1",
+      "mae_rgba": [
+        16.20183,
+        15.82297,
+        16.30574,
+        0.0
+      ],
+      "changed_px": 120058
+    },
+    {
+      "binding": "mg_mount_m1a2_abrams_c*",
+      "source": "fo_mount_c.dds",
+      "result": "mt_mount_c.dds",
+      "size": [
+        512,
+        256
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "fb95f37d7b46f6afa946a62fe8f29616f415e7a332179c3c6e85d117186d28a8",
+      "sha256_after": "6db40b2e8396c55d75fcbdc16e49c2f29175384979236839f20258628e7d3220",
+      "mae_rgba": [
+        24.79815,
+        18.26723,
+        18.23703,
+        0.0
+      ],
+      "changed_px": 129846
+    },
+    {
+      "binding": "mg_mount_m1a2_abrams_n*",
+      "source": "fo_mount_n.dds",
+      "result": "mt_mount_n.dds",
+      "size": [
+        512,
+        256
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "e134373c686b0da1b98a3e5c221578808ce20f829dceb12a3498937fc3d0c07a",
+      "sha256_after": "eb61277c5076770871935d443441cf8dbc348e0c29ba582591ffa9ad727392de",
+      "mae_rgba": [
+        15.23095,
+        7.30806,
+        39.31728,
+        4.18408
+      ],
+      "changed_px": 130925
+    },
+    {
+      "binding": "net_c_ao*",
+      "source": "fo_screen_c_ao.dds",
+      "result": "mt_screen_c_ao.dds",
+      "size": [
+        256,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "81c9eebd79e482cc1fd179cdfaee27070160843b15775f18867df27b2e454b06",
+      "sha256_after": "ada9efac1c8663fc934936dd2eda698a501eb86c23a25f0f24f1827f1b8abfd7",
+      "mae_rgba": [
+        12.61279,
+        13.23438,
+        12.61279,
+        0.0
+      ],
+      "changed_px": 65536
+    },
+    {
+      "binding": "net_c_c*",
+      "source": "fo_screen_c_c.dds",
+      "result": "mt_screen_c_c.dds",
+      "size": [
+        256,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "3c1a429184c91b80c144498440dde7d3348465566504c784f13d0aebd4fee773",
+      "sha256_after": "d59d6cb70ff76e233af533ad3d8a55955202da82d061e5f33ddc0f8d11c1c0ae",
+      "mae_rgba": [
+        15.7549,
+        15.94873,
+        7.8434,
+        123.7207
+      ],
+      "changed_px": 65531
+    },
+    {
+      "binding": "net_c_n*",
+      "source": "fo_screen_c_n.dds",
+      "result": "mt_screen_c_n.dds",
+      "size": [
+        256,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "6ac6445a83c50338a82eec395fc771730b4a7f49b82bc566cbfba62747914d17",
+      "sha256_after": "0b8acda7d26968aa57cf77148a8003dd441a549b5d22cab4606494177009f30c",
+      "mae_rgba": [
+        10.83594,
+        8.73413,
+        28.3125,
+        9.01807
+      ],
+      "changed_px": 65536
+    },
+    {
+      "binding": "net_f_ao*",
+      "source": "fo_screen_f_ao.dds",
+      "result": "mt_screen_f_ao.dds",
+      "size": [
+        256,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "81c9eebd79e482cc1fd179cdfaee27070160843b15775f18867df27b2e454b06",
+      "sha256_after": "6d225bdb60716a9912d037765e771bf3bdcab1659e371b785539b444638e71f0",
+      "mae_rgba": [
+        14.40625,
+        12.25,
+        14.40625,
+        0.0
+      ],
+      "changed_px": 65536
+    },
+    {
+      "binding": "net_f_c*",
+      "source": "fo_screen_f_c.dds",
+      "result": "mt_screen_f_c.dds",
+      "size": [
+        256,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "f0ffb1c4e9e67244d39d7075cf7f391823adb43de40ec2e62933b60fcaa797a3",
+      "sha256_after": "ccd23eed174ec0f7a284b7d35b31048753119947a4bb8da482b26bc9af16d797",
+      "mae_rgba": [
+        7.82654,
+        9.10866,
+        9.48477,
+        163.90625
+      ],
+      "changed_px": 65330
+    },
+    {
+      "binding": "net_f_n*",
+      "source": "fo_screen_f_n.dds",
+      "result": "mt_screen_f_n.dds",
+      "size": [
+        256,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "a6be9a3d5713daa6854f4b426f73b52ba1044c44434d6b7201b06d324d627690",
+      "sha256_after": "46048590f343fbc188588bda8a83c138a077ddcc98dbe130c2f1845136e7b59b",
+      "mae_rgba": [
+        12.76562,
+        12.26562,
+        31.73438,
+        13.8125
+      ],
+      "changed_px": 65536
+    },
+    {
+      "binding": "smooth_barrel_a_c*",
+      "source": "fo_bore_c.dds",
+      "result": "mt_bore_c.dds",
+      "size": [
+        64,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "5798da5102f65542e755ae2542d970d70f61f8a6bc7c659719ec75d79ee8c12e",
+      "sha256_after": "94c08588941b2340401ff50a6b957e717893ec893e3f11dc4e99c55091199232",
+      "mae_rgba": [
+        7.10278,
+        8.19165,
+        7.60956,
+        255.0
+      ],
+      "changed_px": 16384
+    },
+    {
+      "binding": "smooth_barrel_a_n*",
+      "source": "fo_bore_n.dds",
+      "result": "mt_bore_n.dds",
+      "size": [
+        64,
+        256
+      ],
+      "levels": 9,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "7dd853bd37cb69a8ce0949de5ce4e4c8ffda809539fb0f28ef8416ff4a6a95d1",
+      "sha256_after": "7c409d2b2b6f0f2aa790cb4330b6791fcc5186fa085c5631b5be22e06b533135",
+      "mae_rgba": [
+        14.64832,
+        2.09387,
+        32.75977,
+        5.3457
+      ],
+      "changed_px": 16384
+    },
+    {
+      "binding": "us_camo_olive*",
+      "source": "fo_olive.dds",
+      "result": "mt_olive.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "8b8c840af0bdbf9d525f2e584fa6139ba06da8d20d4d144ae702076bed6d4330",
+      "sha256_after": "efc915eb1b5fc4f098bd6e124f4a6ad91b0c926235637ced9a6d6996b715f38d",
+      "mae_rgba": [
+        1.94857,
+        2.60406,
+        3.06527,
+        0.0
+      ],
+      "changed_px": 247742
+    },
+    {
+      "binding": "us_m1a2_abrams_phys_track_ao*",
+      "source": "fo_track_ao.dds",
+      "result": "mt_track_ao.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "61e08acf3a5883259d9d8e5102b6d1d1dfa445cafaa25be7aaad20ca8ff9f29e",
+      "sha256_after": "d4fa8f7a597e11ef970b510a463ad70bd8756022b4dbf3b281d720bfe3c0b2de",
+      "mae_rgba": [
+        49.02876,
+        48.76984,
+        49.09037,
+        0.0
+      ],
+      "changed_px": 218017
+    },
+    {
+      "binding": "us_m1a2_abrams_phys_track_c*",
+      "source": "fo_track_c.dds",
+      "result": "mt_track_c.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "bf17c6f50ea121b53f0f0e10a7eea5993dc84df04b3fad4cc9af835ccef65b93",
+      "sha256_after": "89454d30ee7ebfe099a9b71c97e17e8523c2112e36e7d3a26129ad7279bdd5af",
+      "mae_rgba": [
+        19.03308,
+        17.29138,
+        16.73752,
+        0.0
+      ],
+      "changed_px": 261715
+    },
+    {
+      "binding": "us_m1a2_abrams_phys_track_n*",
+      "source": "fo_track_n.dds",
+      "result": "mt_track_n.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "7de77ad38475b8241ed1a10a98677849a78e3f3a4a60e78e44da19aabf0f847b",
+      "sha256_after": "46538f1f1b1e8b218ed1cb91d0b267673b7dcebb380de13f4eafc4a7f6c12e9f",
+      "mae_rgba": [
+        24.54964,
+        5.9557,
+        60.93162,
+        6.14819
+      ],
+      "changed_px": 262142
+    },
+    {
+      "binding": "us_m1a2_abrams_track_ao*",
+      "source": "fo_distant_ao.dds",
+      "result": "mt_distant_ao.dds",
+      "size": [
+        1024,
+        256
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "74cbba5178510473544b3393399b244dccc1f741519a8333045827b6af7a1b78",
+      "sha256_after": "7128c6e768bc9f5e5d67b09e41138e95c15a38acd3c2d7896157670dfe7a57f6",
+      "mae_rgba": [
+        52.57861,
+        53.66235,
+        52.57861,
+        0.0
+      ],
+      "changed_px": 262144
+    },
+    {
+      "binding": "us_m1a2_abrams_track_c*",
+      "source": "fo_distant_c.dds",
+      "result": "mt_distant_c.dds",
+      "size": [
+        1024,
+        256
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "00f53e8681e2e335601d7b356419810b44be2ad24dc6b3a934c35e7df241f23f",
+      "sha256_after": "4f900f9f1c44b12e304057989c09e30f98fe34f07c68c4f19a149bff20eabd3c",
+      "mae_rgba": [
+        33.03101,
+        29.46771,
+        23.96769,
+        249.375
+      ],
+      "changed_px": 262144
+    },
+    {
+      "binding": "us_m1a2_abrams_track_n*",
+      "source": "fo_distant_n.dds",
+      "result": "mt_distant_n.dds",
+      "size": [
+        1024,
+        256
+      ],
+      "levels": 11,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "ef5f92f2650bdd9b3e9af7d662977694a59b3655ff5678c765ec8a54baa20302",
+      "sha256_after": "1edf8a93392e170e329a04b379ded77090ed7c859109380775c16dded66095f8",
+      "mae_rgba": [
+        42.78226,
+        9.00421,
+        86.91474,
+        2.89508
+      ],
+      "changed_px": 262144
+    },
+    {
+      "binding": "water_barrel_a_ao*",
+      "source": "fo_can_ao.dds",
+      "result": "mt_can_ao.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "bfa73101f76670f4ad13226ad232aa1c32c6582692ba2da81213e4bcc3a4a82e",
+      "sha256_after": "498d96adff9b26c1bc08c1a96da74e1c26a31e48f749434ee128ac600c780a74",
+      "mae_rgba": [
+        64.63687,
+        64.01068,
+        64.75888,
+        0.0
+      ],
+      "changed_px": 255247
+    },
+    {
+      "binding": "water_barrel_a_c*",
+      "source": "fo_can_c.dds",
+      "result": "mt_can_c.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "6156b85cdab836a03bc9c0b396d1e326854958ffa6f2e709e706efd9859b8cdd",
+      "sha256_after": "33167f5a7f4b84a9d45a7fd5037ef3d8a910ad6a1dbe64a0a12c6509a25625d1",
+      "mae_rgba": [
+        15.12645,
+        15.0753,
+        9.97859,
+        0.0
+      ],
+      "changed_px": 260220
+    },
+    {
+      "binding": "water_barrel_a_n*",
+      "source": "fo_can_n.dds",
+      "result": "mt_can_n.dds",
+      "size": [
+        512,
+        512
+      ],
+      "levels": 10,
+      "encoding": "BC3",
+      "byte_equal": false,
+      "sha256_before": "e92a23cb3918882f2673ac30bcc709932bca40fefaed1338a7607080c9406c9c",
+      "sha256_after": "dd3fd07b521340d80e7ff83abe3dc55627d0463c66f8b6d8b568cf03735724ac",
+      "mae_rgba": [
+        26.39376,
+        3.77414,
+        3.15754,
+        3.38243
+      ],
+      "changed_px": 262078
+    }
+  ]
+}

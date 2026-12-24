@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>载具材质库 · WT Materials</title>
+<style>
+:root{--ink:#172b27;--quiet:#52635e;--line:#ccd3ca;--paper:#f2f3ec;--tint:#203f35;--accent:#d2f177;--mono:'Cascadia Mono',Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.62 "Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+h1,h2,h3,p,dl,dd{margin:0}h1{font-size:clamp(25px,2.2vw,38px);font-weight:700;letter-spacing:-1px}h2{font-size:clamp(22px,1.6vw,28px);line-height:1.35}
+small,.muted,summary{color:var(--quiet);font-size:13px}b{font-weight:650}a{color:var(--tint);text-underline-offset:4px}button,input,select{font:inherit;color:inherit}
+button,select,summary{cursor:pointer}button{border:0;background:none}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bc7639;outline-offset:3px}
+header{background:#142e27;color:#eff5eb}.wrap{max-width:1720px;padding:0 4.3vw;margin:auto}
+.row,nav,.bar,.line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header .row{min-height:68px}header a{color:#e1ecdc;text-decoration:none;font-size:14px}header a:hover{text-decoration:underline}
+.brand{display:flex;align-items:center;gap:13px;font:600 15px var(--mono);letter-spacing:2px}.logo{width:28px;height:24px;position:relative;display:inline-block;transform:skewX(-22deg);background:linear-gradient(90deg,#d2f177 22%,transparent 22% 36%,#d2f177 36% 62%,transparent 62% 76%,#d2f177 76%)}
+.number,code,.code{font:13px var(--mono);letter-spacing:.3px}.tag{font:12px var(--mono);background:#38564a;color:var(--accent);padding:5px 8px;border-radius:4px}
+.intro{padding:30px 0 23px}.intro p{color:var(--quiet);margin-top:3px;font-size:14px}
+nav{gap:24px;justify-content:flex-start}nav button{display:flex;align-items:center;gap:7px;padding:10px 0;border-bottom:3px solid transparent;font-size:16px;color:var(--quiet)}
+nav button.on{border-color:var(--tint);font-weight:700;color:var(--ink)}
+nav i{font:13px var(--mono);color:#69756c}nav button.on i{padding:1px 5px;border-radius:4px;background:var(--tint);color:#fff}
+.bar{border-bottom:1px solid var(--line);gap:10px}.filters{padding:15px 0;display:flex;gap:10px;flex-wrap:wrap}
+input,select,.ghost{min-width:0;border:1px solid #bac5bb;border-radius:7px;background:#f9faf5;padding:8px 12px;font-size:14px}
+input{flex:1 1 130px;max-width:100%}.ghost:hover{background:#e3ebdf}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(380px,43%);gap:clamp(18px,2.3vw,44px);align-items:start;padding-bottom:35px}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:start}
+.card{text-align:left;min-width:0;padding:0;display:block;border:1px solid var(--line);border-radius:11px;background:#fff;overflow:hidden;transition:background .12s,border-color .12s}
+.card:hover{border-color:#638172;background:#f7faf3}
+.card.on{box-shadow:0 0 0 2px var(--tint);border-color:var(--tint)}
+.thumb{position:relative;display:block;background:#d3dad7;aspect-ratio:1.6;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .24s}.card:hover img{transform:scale(1.04)}
+.card.on .thumb:after{content:'✓';position:absolute;right:8px;top:8px;display:grid;place-items:center;background:var(--tint);color:var(--accent);font:700 15px system-ui;width:23px;height:23px;border-radius:99px}
+.caption{padding:11px 12px 13px;display:grid;gap:5px}.caption b{font-size:14px;line-height:1.5}.caption .code{color:#59675d;word-break:break-all;font-size:12px}
+.swatches{display:flex;gap:3px;height:6px;margin-top:3px}.swatches i{flex:1;border-radius:2px;box-shadow:inset 0 0 0 1px #0001}
+aside{position:sticky;top:12px;margin-top:15px;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+#render{width:100%;background:#d5dbd7;aspect-ratio:1.6;display:block;object-fit:cover}
+.viewer{position:relative}.viewer a{position:absolute;right:12px;bottom:12px;color:#edf3f0;background:#102923dc;padding:6px 11px;border-radius:5px;text-decoration:none;font-size:12px}
+.information{padding:20px 22px 22px;display:grid;gap:12px}
+#identifier{padding:6px 9px;background:#edf1e9;border-radius:4px;overflow-wrap:anywhere}
+#notes{font-size:14px;color:#354e45}#params{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px;padding:14px 0;border-block:1px solid #e0e7e1}
+dt{font-size:12px;color:#67776d}dd{font-weight:600;word-break:break-word;font-size:14px}
+.tokens{display:flex;gap:5px;flex-wrap:wrap}.token{font:12px var(--mono);display:inline-flex;align-items:center;gap:5px;background:#f6f7f5;border:1px solid #e6eae5;padding:4px 7px;border-radius:6px}.token i{width:18px;height:18px;border-radius:3px}
+.source{font-size:13px;color:var(--quiet)}.source a{font-size:13px}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.primary{border-radius:7px;background:var(--tint);color:#fff;padding:9px 14px;font-size:14px}.primary:hover{background:#2e624a}
+.actions a{font-size:14px;margin-left:auto}details{margin-top:4px}summary{font-weight:550}details p,.actionNote{font-size:13px;color:#52635e;margin:6px 0 0}
+footer{border-top:1px solid var(--line);padding:20px 0 26px;color:var(--quiet);font-size:13px}
+@media(min-width:1650px){.wrap{padding-inline:64px}#cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1230px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.layout{grid-template-columns:1fr;display:flex;flex-direction:column-reverse}.layout>*{width:100%}aside{position:static}#cards{grid-template-columns:repeat(3,minmax(0,1fr))}.intro{padding-top:20px}header a{font-size:12px}nav{gap:15px}.brand{font-size:13px}header .row{min-height:56px}.tag{display:none}}
+@media(max-width:620px){.brand{letter-spacing:1px}.logo{width:21px;height:18px}.wrap{padding-inline:15px}.intro{padding-bottom:11px}#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.caption{padding:9px}.information{padding:15px}nav{gap:8px;justify-content:space-between;flex:1}nav button{font-size:14px;gap:3px}nav i{font-size:12px}header .row{gap:8px}.row.links{gap:10px}.filters{gap:7px}.card .code{font-size:11px}.actions a{margin-left:0}#params{gap:8px}.line{gap:6px}.filterCount{display:none}}
+</style>
+<header><div class="wrap row"><div class="brand"><i class="logo"></i>WT MATERIALS <span class="tag">0.5</span></div>
+<div class="row links"><a href="../examples/review/review.html">分件复核</a><a href="../README.md">使用说明 ↗</a></div></div></header>
+<main class="wrap">
+<div class="intro"><h1>载具材质库</h1><p>同一块试板看材质，同一台巡检车看涂装。选择小样，查看配方和对应参数。</p></div>
+<div class="bar"><nav id="categories" aria-label="材质库分类"></nav><span class="muted filterCount" id="count"></span></div>
+<div class="layout">
+<div><div class="filters"><input id="search" type="search" placeholder="搜索名称、编号或用途" aria-label="搜索预设"><select id="operator" aria-label="使用方"></select><select id="era" aria-label="年代"></select><button id="reset" class="ghost">重置</button></div>
+<div id="cards"></div><p id="empty" hidden>没有符合条件的预设，请调整筛选条件。</p></div>
+<aside id="detail">
+<div class="viewer"><img id="render" alt="材质示例"><a id="photo" target="_blank" rel="noopener">查看原图 ↗</a></div>
+<div class="information">
+<div class="line"><h2 id="name"></h2><code id="identifier"></code></div>
+<p id="notes"></p>
+<div class="tokens" id="colors"></div>
+<dl id="params"></dl>
+<div class="source" id="source"></div>
+<div class="actions"><button class="primary" id="recipe">下载示例任务</button><button class="ghost" id="copy">复制编号</button><a id="json" target="_blank" rel="noopener">预设 JSON ↗</a></div>
+<p id="action" class="actionNote" role="status"></p>
+<details><summary>怎样复现当前小样</summary><p id="how"></p><p>将下载的任务保存在工具包根目录，运行 <code>python -m wtmaterials build sample.json -o result</code>。输出目录需使用新名称。</p></details>
+</div>
+</aside>
+</div>
+</main>
+<footer><div class="wrap">全部小样均使用程序生成的材质和 Blender 工作室光照。国家与年代用于风格分类，未校准历史标准色。运行工具无需联网。</div></footer>
+<script id="data" type="application/json">__LIBRARY__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),data=JSON.parse($("data").textContent);
+const labels={paints:"漆面",environments:"环境",conditions:"车况",materials:"基础材质"};
+const nation={us:"美国",ussr:"苏联",de:"德国",cn:"中国",uk:"英国",jp:"日本",generic:"通用"};
+const era={ww2:"二战",cold_war:"冷战",modern:"现代",unknown:"不限年代"};
+const mode={solid:"纯色",organic:"有机斑块",digital:"数码",angular:"折线",stripe:"曲线斑带"};
+const kind={paint:"漆层",alloy:"金属",rubber:"橡胶",glass:"玻璃",cloth:"织物",plastic:"塑料",wood:"木材",grip:"防滑层",cable:"缆索",screen:"网罩"};
+const code=(e,k)=>e[k]||k;
+function create(type,text,cls){let el=document.createElement(type);if(text!=null)el.textContent=text;if(cls)el.className=cls;return el}
+function opts(id,caption,values){$(id).add(new Option(caption,""));for(let k of [...new Set(data.cards.filter(x=>x.kind==="paints").map(x=>x[id]))])$(id).add(new Option(code(values,k),k))}
+opts("operator","所有使用方",nation);opts("era","所有时期",era);
+let group="paints",item=data.cards.find(x=>x.id==="us_olive"),results=[];
+function colors(e){
+ return e.colors||(e.kind==="materials"?[e.color,e.under,e.primer]:e.kind==="environments"?[e.dust_color,e.mud_color,e.rust_color,e.salt_color]:[])
+}
+function addParam(name,value){const el=create('div');el.append(create('dt',name),create('dd',value));$("params").append(el)}
+function details(e){
+ item=e;
+ $("action").textContent="";
+ $("name").textContent=e.label;$("identifier").textContent=e.id;$("notes").textContent=e.note;
+ $("render").alt=e.label;$("render").hidden=$("photo").hidden=!e.photo;
+ if(e.photo){$("render").src=e.photo;$("photo").href=e.photo}
+ $("json").href=e.file;$("params").replaceChildren();$("colors").replaceChildren();
+ const names=e.colors?["主色","辅色","第三色","第四色"]:e.kind==="materials"?["基色","底材","底漆"]:["尘","泥","锈","盐"];
+ colors(e).forEach((col,i)=>{const a=create("span",null,"token"),c=create("i");c.style.background=col;a.append(c,document.createTextNode(names[i]+" "+col));$("colors").append(a)});
+ $("colors").hidden=colors(e).length===0;
+ if(group==="paints"){
+  addParam("使用方",code(nation,e.operator));addParam("时期",code(era,e.era));addParam("分色",mode[e.mode]);
+  addParam("图案尺度",e.mode==="solid"?"—":e.motif+" 米");addParam("粗糙度偏移",e.finish_offset);addParam("褪色倍率",e.aging);
+ }else if(group==="materials"){
+  addParam("类别",kind[e.family]);addParam("换漆",e.finish==="fixed"?"固定":"跟随漆面");
+  for(let [name,k] of [["粗糙度","rough"],["金属度","metal"],["磨损倍率","wear"],["铁锈系数","rust"]])addParam(name,e[k]);
+ }else{
+  for(let [name,k] of (group==="environments"?[["浮尘","dust"],["溅泥","mud"],["雨水","rain"],["积雪","snow"],["盐分","salt"],["溅射高度（米）","splash_height"]]:[["暴露","exposure"],["磨损","damage"],["附着","dirt"],["氧化","oxidation"],["油脂","grease"],["褪色","fade"]]))addParam(name,e[k]);
+ }
+ const source=data.sources[e.source];
+ $("source").replaceChildren(document.createTextNode(e.confidence+"　·　"));
+ if(source.url){const link=create("a",source.label+" ↗");link.href=source.url;link.target="_blank";link.rel="noopener";$("source").append(link)}else $("source").append(source.label);
+ $("source").title=source.scope;
+ $("how").textContent=group==="materials"?"小样使用标准试板。下载的任务会把该材质指定给巡检车侧板，其他零件沿用原有设定。":"巡检车使用固定种子 1042，默认搭配深橄榄绿、温带干尘和日常服役。当前分类只替换其中一项。";
+ for(let card of $("cards").children){const on=card.dataset.id===e.id;card.classList.toggle("on",on);card.setAttribute("aria-pressed",String(on))}
+}
+function draw(){
+ const query=$("search").value.trim().toLowerCase();
+ const usePaint=group==="paints";
+ $("operator").hidden=$("era").hidden=!usePaint;
+ results=data.cards.filter(x=>x.kind===group&&(!usePaint||((!$("operator").value||$("operator").value===x.operator)&&(!$("era").value||$("era").value===x.era)))&&[x.id,x.label,x.note,nation[x.operator]||"",era[x.era]||""].join(" ").toLowerCase().includes(query));
+ $("cards").replaceChildren();$("count").textContent=results.length+" 个预设　/　共 "+data.cards.length+" 个";
+ $("empty").hidden=!!results.length;$("detail").hidden=!results.length;
+ for(const x of results){
+  const btn=create("button",null,"card");btn.dataset.id=x.id;
+  const pic=create("span",null,"thumb");if(x.photo){const photo=create("img");photo.src=x.photo;photo.alt="";photo.loading="lazy";pic.append(photo)}
+  const cap=create("span",null,"caption");cap.append(create("b",x.label),create("span",x.id,"code"));
+  const sw=create("span",null,"swatches");for(let col of colors(x)){const c=create("i");c.style.background=col;sw.append(c)}if(colors(x).length)cap.append(sw);
+  btn.append(pic,cap);
+  btn.onclick=()=>{details(x);if(innerWidth<861)$("detail").scrollIntoView({block:"start"})};$("cards").append(btn)
+ }
+ if(results.length)details(results.includes(item)?item:results[0]);
+ for(let btn of $("categories").children){const on=btn.dataset.key===group;btn.classList.toggle("on",on);btn.setAttribute("aria-pressed",String(on))}
+}
+function reset(){$("search").value=$("operator").value=$("era").value="";draw()}
+for(let [key,value] of Object.entries(labels)){
+ const btn=create("button",value);btn.dataset.key=key;btn.append(create("i",data.cards.filter(c=>c.kind===key).length));btn.onclick=()=>{group=key;reset()};$("categories").append(btn)
+}
+$("search").oninput=draw;$("operator").onchange=$("era").onchange=draw;$("reset").onclick=reset;
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(item.id);$("action").textContent="已复制 "+item.id}catch{const sel=window.getSelection();sel.selectAllChildren($("identifier"));$("action").textContent="编号已选中，可按 Ctrl+C 复制。"}};
+$("recipe").onclick=()=>{
+ const job=JSON.parse(JSON.stringify(data.example));job.model="examples/surveyor/surveyor.glb";job.paint="us_olive";
+ if(group==="materials")job.parts["19_shields"]={material:item.id};
+ else job[group.slice(0,-1)]=item.id;
+ const a=create("a"),url=URL.createObjectURL(new Blob([JSON.stringify(job,null,2)],{type:"application/json"}));a.download="sample.json";a.href=url;a.click();setTimeout(()=>URL.revokeObjectURL(url),2500);
+ $("action").textContent="请将 sample.json 放入工具包根目录。"+(group==="materials"?"该材质分配给巡检车侧板。":"")+"下方有复现命令。";
+};
+draw();
+</script>
+</html>

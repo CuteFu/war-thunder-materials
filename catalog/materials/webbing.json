@@ -1,0 +1,23 @@
+{
+  "id": "webbing",
+  "version": 1,
+  "label": "织带",
+  "note": "深色束带、吊带与帆布边缘。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "cloth",
+  "finish": "fixed",
+  "color": "#373B2D",
+  "under": "#474737",
+  "primer": "#634A39",
+  "rough": 0.83,
+  "metal": 0,
+  "grain": 0.8,
+  "variation": 0.86,
+  "wear": 0.23,
+  "soil": 1.05,
+  "wet": 1.26,
+  "rust": 0,
+  "under_metal": 0,
+  "alpha": 1.0
+}

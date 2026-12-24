@@ -1,0 +1,21 @@
+{
+  "id": "generic_gray",
+  "version": 1,
+  "label": "素灰检查漆",
+  "note": "适合查看倒角、接缝和表面粗糙度。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "generic",
+  "branch": "ground",
+  "era": "unknown",
+  "scheme": "neutral",
+  "colors": [
+    "#858783"
+  ],
+  "mode": "solid",
+  "motif": 1.6,
+  "softness": 0.016,
+  "finish_offset": -0.025,
+  "aging": 0.42,
+  "primer": "#676057"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "uk_two",
+  "version": 1,
+  "label": "英国 · 绿黑双拼",
+  "note": "宽幅曲线和低饱和绿黑组合。",
+  "source": "uk_modern",
+  "confidence": "风格近似",
+  "operator": "uk",
+  "branch": "ground",
+  "era": "modern",
+  "scheme": "woodland",
+  "colors": [
+    "#535D43",
+    "#282C27"
+  ],
+  "mode": "stripe",
+  "motif": 1.86,
+  "softness": 0.021,
+  "finish_offset": 0.026,
+  "aging": 0.93,
+  "primer": "#634837"
+}

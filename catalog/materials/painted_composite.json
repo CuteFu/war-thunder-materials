@@ -1,0 +1,23 @@
+{
+  "id": "painted_composite",
+  "version": 1,
+  "label": "复合材料蒙皮",
+  "note": "非金属外壳，损伤不露金属。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "paint",
+  "finish": "composite",
+  "color": "#3F4B42",
+  "under": "#4B4D4A",
+  "primer": "#797663",
+  "rough": 0.563,
+  "metal": 0.012,
+  "grain": 0.72,
+  "variation": 0.93,
+  "wear": 0.64,
+  "soil": 0.94,
+  "wet": 0.97,
+  "rust": 0,
+  "under_metal": 0.02,
+  "alpha": 1.0
+}

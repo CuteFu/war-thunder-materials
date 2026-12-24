@@ -1,0 +1,26 @@
+{
+  "id": "urban",
+  "version": 1,
+  "label": "城市灰尘",
+  "note": "混凝土色细尘与较浅的底部污迹。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "dust_color": "#8D8C85",
+  "mud_color": "#5B574F",
+  "rust_color": "#6F4029",
+  "salt_color": "#B5B2A4",
+  "dust": 0.84,
+  "mud": 0.18,
+  "rain": 0.096,
+  "snow": 0,
+  "salt": 0,
+  "abrasive": 0.53,
+  "humid": 0.35,
+  "settling": 1.04,
+  "wind": [
+    0.1,
+    -0.35
+  ],
+  "splash_height": 0.94,
+  "grain_size": 0.59
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>载具材质队列 · WT Materials</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4ee;color:#142c2a;font:15px/1.55 "Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+main,header>div{width:min(1520px,93vw);margin:auto}header{background:#142e2c;color:#f2f6ed}
+header>div,nav,.stats,.end,.brand,footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap}header>div{justify-content:space-between;padding:20px 0}
+.brand{font:600 15px ui-monospace,Consolas,monospace;letter-spacing:1px}.brand svg{color:#d7ed94}header small{color:#afc2bc}
+a{text-decoration:none;color:#006e5f;font-weight:600}a:hover{text-decoration:underline}header a{color:#dcf095}
+h1{font-size:clamp(30px,3.1vw,56px);line-height:1.12;margin:9px 0 13px;letter-spacing:-1.7px}
+p,h2,h3{margin:0}.intro{padding:40px 0 27px}.intro p,.muted{color:#506561}.mono{font:13px/1.5 ui-monospace,Consolas,monospace;letter-spacing:1px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.stats button{text-align:left;border-radius:6px;position:relative;background:#fff;border:1px solid #d5ddd7;padding:15px 20px;line-height:1.4;color:#435652}
+button,input{font:inherit;border-radius:5px;border:1px solid #cbd6cf;color:inherit;background:#fff;padding:9px 15px;cursor:pointer}
+input{cursor:text;width:min(100%,380px)}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #44b8a0}
+button:hover{border-color:#337767}.stats button.active{background:#193b36;color:#fff;border-color:#193b36}
+.stats strong{display:block;font:600 clamp(29px,3vw,50px)/1.12 "Bahnschrift","Segoe UI",sans-serif}
+.stats button.active strong{color:#dceda6}button[data-k="review"] strong{color:#a96323}button[data-k="error"] strong{color:#ab433a}
+nav{margin:26px 0 20px;gap:10px}nav h2{font-size:21px;margin-right:auto}.check{display:flex;align-items:center;gap:8px}.check input{width:17px;height:17px;accent-color:#006e5f}
+#items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:18px}
+article{border-radius:7px;background:#fff;border:1px solid #d2dbd4;overflow:hidden;display:flex;flex-direction:column}
+.visual{width:100%;aspect-ratio:100/61;position:relative;display:grid;place-items:center;background:#d5dcd9}
+.visual img{display:block;width:100%;height:100%;object-fit:cover}
+.visual.blank{background:repeating-linear-gradient(120deg,#e8eae5 0 12px,#e6e8e3 12px 24px);color:#48615a;font-size:18px}
+.badge{position:absolute;top:12px;left:12px;border-radius:4px;padding:4px 9px;font-size:12px;font-weight:600;background:#193c34;color:white}
+.review .badge{background:#985212}.error .badge{background:#9e342e}.queued .badge{background:#5b6264}.cached .badge{background:#315773}
+.body{padding:15px 17px;overflow-wrap:anywhere}.body h3{font-size:19px;letter-spacing:-.3px}
+.body p{color:#647772;font-size:13px;margin-top:5px}.body .warn{color:#89501c;padding-top:4px}
+.end{border-top:1px solid #e4e9e4;padding:13px 17px;margin-top:auto;font-size:13px}
+footer{margin:38px 0;padding-top:18px;border-top:1px solid #cad3cc;color:#526661;font-size:13px;justify-content:space-between}
+#empty{text-align:center;background:white;padding:42px}
+@media(max-width:720px){.stats{gap:4px}.stats button{padding:11px 5px;font-size:11px}.stats strong{font-size:26px}.intro{padding-top:26px}.brand{font-size:13px;gap:7px}header small{display:none}header a{font-size:13px}nav input{order:3;flex-basis:100%;width:100%}footer{margin-top:22px}}
+</style>
+<header><div><div class="brand"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="8.5"/><path d="M0 12h24M12 0v24"/></svg> WT MATERIALS <small id="ver"></small></div><a href="issues.csv" download>异常清单 CSV ↘</a></div></header>
+<main>
+<div class="intro"><div class="mono">BATCH &nbsp; / &nbsp; 离线预览</div><h1>载具材质队列</h1><p id="intro"></p></div>
+<div id="stats" class="stats" aria-label="按完成状态筛选"></div>
+<nav><h2 id="count" aria-live="polite"></h2><label class="check"><input type="checkbox" id="warn">只看有提示的成品</label><input type="search" id="query" placeholder="搜索任务、模型或配方编号" aria-label="搜索队列"></nav>
+<div id="items"></div><p id="empty" hidden>没有符合条件的任务。切换上方筛选或清空搜索词。</p>
+<footer><span>预览按实际 UV 采样基础色、粗糙度、金属度和 AO。法线和细节请用 Blender 检查。</span><a href="batch.json">查看运行记录 ↗</a></footer>
+</main>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent)
+const names={all:'全部',done:'新生成',cached:'已复用',review:'待复核',error:'异常',queued:'未执行'}
+const el=(type,t,cl)=>{let e=document.createElement(type);if(t!=null)e.textContent=t;if(cl)e.className=cl;return e}
+const link=(t,path)=>{let a=el('a',t);a.href=path;a.target='_blank';a.rel='noopener';return a}
+let filter='all'
+$('ver').textContent=' / '+data.version
+$('intro').textContent=data.unique_inputs+' 份不同输入文件，'+data.geometries+' 个有记录的几何指纹。复用 '+data.reused_pages+' 页烘焙，'+data.warnings+' 项成品有提示。本轮 '+data.seconds+' 秒。'
+function card(r){
+ const art=el('article',null,r.status),area=el('div',null,'visual'),end=el('div',null,'end'),body=el('div',null,'body')
+ const info=el('span',String(r.row).padStart(3,'0')+'　'+names[r.status],'badge')
+ let uri=r.folder?r.folder+'/preview.jpg':r.review?r.review.replace('review.html','parts.png'):null
+ if(uri){
+  let a=link('',uri),im=el('img');im.src=uri;im.loading='lazy';im.alt=r.id+' · '+(r.review?'分组图':'成品预览');a.append(im);area.append(a)
+ }else{area.classList.add('blank');area.append(el('strong',r.status==='queued'?'续跑时处理':'需要检查输入'))}
+ area.append(info);art.append(area)
+ body.append(el('h3',r.id))
+ if(r.model!==r.id)body.append(el('p',r.model))
+ if(r.folder){
+  body.append(el('p',[r.paint,r.environment,r.condition].filter(Boolean).join('  /  '),'mono'))
+  end.append(link('查看预览 ↗',uri),link('任务',r.folder+'/job.json'),link('部件表',r.folder+'/pbr/parts.json'),link('验证报告',r.folder+'/pbr/report.json'))
+ }
+ if(r.review)end.append(link('打开复核页 ↗',r.review),link('逐组建议',r.review.replace('review.html','proposals.json')))
+ if(r.message)body.append(el('p',r.message,'warn'))
+ art.append(body);if(end.childElementCount)art.append(end);return art
+}
+function render(){
+ let q=$('query').value.toLowerCase(),warn=$('warn').checked
+ let list=data.rows.filter(r=>(filter==='all'||filter===r.status)&&(!warn||r.warnings?.length)&&[r.id,r.model,r.paint,r.environment,r.condition,r.message].join(' ').toLowerCase().includes(q))
+ $('items').replaceChildren(...list.map(card));$('count').textContent='结果　'+list.length+' / '+data.tasks
+ $('empty').hidden=list.length>0
+ for(let b of $('stats').children){let active=b.dataset.k===filter;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active)}
+}
+for(const [k,t] of Object.entries(names)){
+ if(k==='queued'&&!data.counts.queued)continue
+ const b=el('button');b.dataset.k=k;b.append(el('strong',k==='all'?data.tasks:data.counts[k]||0),t)
+ b.onclick=()=>{filter=k;if(k==='error'||k==='review'||k==='queued')$('warn').checked=false;render()};$('stats').append(b)
+}
+$('stats').style.gridTemplateColumns='repeat('+$('stats').children.length+',1fr)'
+$('query').oninput=$('warn').onchange=render;render()
+</script></html>

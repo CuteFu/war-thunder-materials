@@ -1,0 +1,26 @@
+{
+  "id": "temperate_dust",
+  "version": 1,
+  "label": "温带干尘",
+  "note": "浅褐薄尘以低位和凹缝为主。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "dust_color": "#766A56",
+  "mud_color": "#65523C",
+  "rust_color": "#834D2C",
+  "salt_color": "#B6B49C",
+  "dust": 0.54,
+  "mud": 0.081,
+  "rain": 0.022,
+  "snow": 0,
+  "salt": 0,
+  "abrasive": 0.18,
+  "humid": 0.27,
+  "settling": 1,
+  "wind": [
+    0.7,
+    0.3
+  ],
+  "splash_height": 1.09,
+  "grain_size": 0.92
+}

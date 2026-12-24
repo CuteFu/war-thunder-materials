@@ -1,0 +1,21 @@
+{
+  "id": "us_od",
+  "version": 1,
+  "label": "美军 · 早期橄榄褐",
+  "note": "偏黄褐的旧式漆面取向。",
+  "source": "us_early",
+  "confidence": "风格近似",
+  "operator": "us",
+  "branch": "ground",
+  "era": "ww2",
+  "scheme": "olive",
+  "colors": [
+    "#575539"
+  ],
+  "mode": "solid",
+  "motif": 1.6,
+  "softness": 0.025,
+  "finish_offset": 0.028,
+  "aging": 1.17,
+  "primer": "#70503A"
+}

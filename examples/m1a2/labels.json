@@ -1,0 +1,1235 @@
+{
+  "geometry_id": "71bde00be0cc0daba79a9f554e19d59c06f25e044ac65c06419bf3951fe28bc4",
+  "parts": {
+    "hull-000-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "top",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-001-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 12,
+      "assembly": "travel-1",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-002-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-2"
+    },
+    "hull-003-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-3",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-004-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-4"
+    },
+    "hull-005-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-5",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-006-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-6"
+    },
+    "hull-007-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-7",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-008-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-8"
+    },
+    "hull-009-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-9",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-010-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-10"
+    },
+    "hull-011-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-11",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-012-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-12"
+    },
+    "hull-013-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-13",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-014-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-14"
+    },
+    "hull-015-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-15",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-016-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-16"
+    },
+    "hull-017-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-17",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-018-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-18"
+    },
+    "hull-019-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-19",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-020-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-20"
+    },
+    "hull-049-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-49",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-050-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-50"
+    },
+    "hull-051-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-51",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-052-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-52"
+    },
+    "hull-053-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-53",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-054-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-54"
+    },
+    "hull-055-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-55",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-056-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-56"
+    },
+    "hull-072-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-072-00-6": {
+      "material": "flap",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 4,
+      "assembly": "body"
+    },
+    "hull-074-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-074-00-6": {
+      "material": "flap",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 4,
+      "assembly": "body"
+    },
+    "hull-075-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-076-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-077-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-078-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-079-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-080-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-081-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-082-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-083-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-084-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-085-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-086-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-087-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-088-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-089-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "exhaust",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-090-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "exhaust",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-091-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 12,
+      "assembly": "travel-91"
+    },
+    "hull-092-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-92",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-093-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 12,
+      "assembly": "travel-93",
+      "axis": "Y",
+      "tire": 0.806
+    },
+    "hull-094-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-94",
+      "axis": "Y",
+      "tire": 0.806
+    },
+    "hull-095-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "travel-95"
+    },
+    "hull-096-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-96",
+      "axis": "Y",
+      "tire": 0.824
+    },
+    "hull-097-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-97",
+      "axis": "Y",
+      "tire": 0.806
+    },
+    "hull-098-00-0": {
+      "material": "armor_steel",
+      "page": "hull",
+      "feature": "roadwheel",
+      "priority": 0,
+      "assembly": "travel-98",
+      "axis": "Y",
+      "tire": 0.806
+    },
+    "hull-000-01-0": {
+      "material": "inner_enamel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": -16,
+      "assembly": "body"
+    },
+    "hull-079-01-0": {
+      "material": "inner_enamel",
+      "page": "hull",
+      "feature": "plain",
+      "priority": -16,
+      "assembly": "body"
+    },
+    "lamp-075-02-0": {
+      "material": "headlight",
+      "page": "lamp",
+      "feature": "lens",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "lamp-076-02-0": {
+      "material": "headlight",
+      "page": "lamp",
+      "feature": "lens",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "lamp-075-03-0": {
+      "material": "aluminium",
+      "page": "lamp",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "lamp-076-03-0": {
+      "material": "aluminium",
+      "page": "lamp",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "hull-077-06-0": {
+      "material": "tail_lamp",
+      "page": "hull",
+      "feature": "lens",
+      "priority": 29,
+      "assembly": "body"
+    },
+    "hull-078-06-0": {
+      "material": "tail_lamp",
+      "page": "hull",
+      "feature": "lens",
+      "priority": 29,
+      "assembly": "body"
+    },
+    "skirts-057-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 7,
+      "assembly": "body"
+    },
+    "skirts-058-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 7,
+      "assembly": "body"
+    },
+    "skirts-059-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 7,
+      "assembly": "body"
+    },
+    "skirts-060-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 7,
+      "assembly": "body"
+    },
+    "skirts-061-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 7,
+      "assembly": "body"
+    },
+    "skirts-062-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 7,
+      "assembly": "body"
+    },
+    "skirts-063-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 7,
+      "assembly": "body"
+    },
+    "skirts-064-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "skirts-065-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "skirts-066-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "skirts-067-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "skirts-068-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "skirts-069-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "skirts-070-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "skirts-071-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "skirts-073-07-0": {
+      "material": "armor_steel",
+      "page": "skirts",
+      "feature": "skirt",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "guard-099-08-0": {
+      "material": "armor_steel",
+      "page": "guard",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "body"
+    },
+    "turret-021-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-021-09-1": {
+      "material": "tow_cable",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 4,
+      "assembly": "upper"
+    },
+    "turret-021-09-2": {
+      "material": "bare_steel",
+      "page": "turret",
+      "feature": "connector",
+      "priority": 4,
+      "assembly": "upper"
+    },
+    "turret-022-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-023-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-027-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-031-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-032-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-033-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 6,
+      "assembly": "upper"
+    },
+    "turret-034-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 6,
+      "assembly": "upper"
+    },
+    "turret-035-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-036-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-037-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-038-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-039-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-040-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-045-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-046-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-047-09-0": {
+      "material": "armor_steel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "turret-021-10-0": {
+      "material": "inner_enamel",
+      "page": "turret",
+      "feature": "plain",
+      "priority": -16,
+      "assembly": "upper"
+    },
+    "roll-041-11-0": {
+      "material": "canvas",
+      "page": "roll",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper",
+      "adjust": {
+        "color": "#656047"
+      }
+    },
+    "roll-041-11-3": {
+      "material": "webbing",
+      "page": "roll",
+      "feature": "plain",
+      "priority": 4,
+      "assembly": "upper"
+    },
+    "can-037-12-0": {
+      "material": "plastic",
+      "page": "can",
+      "feature": "plain",
+      "priority": 16,
+      "assembly": "upper"
+    },
+    "can-038-12-0": {
+      "material": "plastic",
+      "page": "can",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "can-039-12-0": {
+      "material": "plastic",
+      "page": "can",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "can-040-12-0": {
+      "material": "plastic",
+      "page": "can",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "pack-042-13-0": {
+      "material": "canvas",
+      "page": "pack",
+      "feature": "plain",
+      "priority": 16,
+      "assembly": "upper"
+    },
+    "pack-042-13-4": {
+      "material": "gunmetal",
+      "page": "pack",
+      "feature": "plain",
+      "priority": 20,
+      "assembly": "upper"
+    },
+    "pack-042-13-5": {
+      "material": "webbing",
+      "page": "pack",
+      "feature": "plain",
+      "priority": 20,
+      "assembly": "upper"
+    },
+    "pack-043-13-0": {
+      "material": "canvas",
+      "page": "pack",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "pack-043-13-4": {
+      "material": "gunmetal",
+      "page": "pack",
+      "feature": "plain",
+      "priority": 4,
+      "assembly": "upper"
+    },
+    "pack-043-13-5": {
+      "material": "webbing",
+      "page": "pack",
+      "feature": "plain",
+      "priority": 4,
+      "assembly": "upper"
+    },
+    "pack-044-13-0": {
+      "material": "canvas",
+      "page": "pack",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "pack-044-13-4": {
+      "material": "gunmetal",
+      "page": "pack",
+      "feature": "plain",
+      "priority": 4,
+      "assembly": "upper"
+    },
+    "pack-044-13-5": {
+      "material": "webbing",
+      "page": "pack",
+      "feature": "plain",
+      "priority": 4,
+      "assembly": "upper"
+    },
+    "mount-025-14-0": {
+      "material": "armor_steel",
+      "page": "mount",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "mount-026-14-0": {
+      "material": "armor_steel",
+      "page": "mount",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "m240-023-15-0": {
+      "material": "gunmetal",
+      "page": "m240",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "box-023-16-0": {
+      "material": "armor_steel",
+      "page": "box",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "belt_762-023-17-0": {
+      "material": "brass",
+      "page": "belt_762",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "m2hb-024-18-0": {
+      "material": "gunmetal",
+      "page": "m2hb",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "m2hb-030-18-0": {
+      "material": "gunmetal",
+      "page": "m2hb",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "belt_50-024-19-0": {
+      "material": "brass",
+      "page": "belt_50",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "gun-028-20-0": {
+      "material": "armor_steel",
+      "page": "gun",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "barrel"
+    },
+    "gun-029-20-0": {
+      "material": "armor_steel",
+      "page": "gun",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "barrel"
+    },
+    "apu-048-22-0": {
+      "material": "armor_steel",
+      "page": "apu",
+      "feature": "plain",
+      "priority": 0,
+      "assembly": "upper"
+    },
+    "track-100-23-0": {
+      "material": "track_steel",
+      "page": "track",
+      "feature": "track",
+      "priority": 5,
+      "assembly": "travel-100"
+    },
+    "track-100-23-0-link": {
+      "material": "track_steel",
+      "page": "track",
+      "feature": "track",
+      "priority": 50,
+      "assembly": "travel-100"
+    },
+    "track-101-23-0": {
+      "material": "track_steel",
+      "page": "track",
+      "feature": "track",
+      "priority": 0,
+      "assembly": "travel-101"
+    }
+  },
+  "regions": [
+    {
+      "part": "hull-000-00-0",
+      "box": [
+        [
+          0.89,
+          -1.65,
+          1.171
+        ],
+        [
+          3.43,
+          -1.18,
+          1.6
+        ]
+      ],
+      "set": {
+        "material": "grip",
+        "feature": "plain"
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "min_dot": 0.96
+    },
+    {
+      "part": "hull-000-00-0",
+      "box": [
+        [
+          0.89,
+          -0.948,
+          1.171
+        ],
+        [
+          3.43,
+          0.948,
+          1.6
+        ]
+      ],
+      "set": {
+        "material": "grip",
+        "feature": "plain"
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "min_dot": 0.96
+    },
+    {
+      "part": "hull-000-00-0",
+      "box": [
+        [
+          0.89,
+          1.18,
+          1.171
+        ],
+        [
+          3.43,
+          1.65,
+          1.6
+        ]
+      ],
+      "set": {
+        "material": "grip",
+        "feature": "plain"
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "min_dot": 0.96
+    },
+    {
+      "part": "hull-079-00-0",
+      "box": [
+        [
+          1.8,
+          -0.096,
+          1.461
+        ],
+        [
+          1.808,
+          0.164,
+          1.533
+        ]
+      ],
+      "set": {
+        "material": "optic",
+        "feature": "plain"
+      },
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "min_dot": 0.92
+    },
+    {
+      "part": "hull-079-00-0",
+      "box": [
+        [
+          1.7,
+          -0.4,
+          1.478
+        ],
+        [
+          1.822,
+          0.4,
+          1.533
+        ]
+      ],
+      "set": {
+        "material": "optic",
+        "feature": "plain"
+      },
+      "normal": [
+        0.6,
+        0.8,
+        0
+      ],
+      "min_dot": 0.98
+    },
+    {
+      "part": "turret-021-09-0",
+      "box": [
+        [
+          0.468,
+          -1.0,
+          2.32
+        ],
+        [
+          0.522,
+          -0.8280000000000001,
+          2.498
+        ]
+      ],
+      "set": {
+        "material": "optic",
+        "feature": "plain"
+      },
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "min_dot": 0.94
+    },
+    {
+      "part": "turret-021-09-0",
+      "box": [
+        [
+          -0.298,
+          -0.655,
+          2.579
+        ],
+        [
+          -0.26799999999999996,
+          -0.359,
+          2.681
+        ]
+      ],
+      "set": {
+        "material": "optic",
+        "feature": "plain"
+      },
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "min_dot": 0.962
+    },
+    {
+      "part": "turret-021-09-0",
+      "box": [
+        [
+          -0.5233238097667515,
+          -0.9241930009000631,
+          2.579
+        ],
+        [
+          -0.292806999099937,
+          -0.6936761902332486,
+          2.681
+        ]
+      ],
+      "set": {
+        "material": "optic",
+        "feature": "plain"
+      },
+      "normal": [
+        0.7071067811865474,
+        -0.7071067811865477,
+        0.0
+      ],
+      "min_dot": 0.962
+    },
+    {
+      "part": "turret-047-09-0",
+      "box": [
+        [
+          0.195,
+          0.638,
+          2.54
+        ],
+        [
+          0.203,
+          0.776,
+          2.68
+        ]
+      ],
+      "set": {
+        "material": "optic_violet",
+        "feature": "plain"
+      },
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "min_dot": 0.95
+    },
+    {
+      "part": "track-100-23-0-link",
+      "box": [
+        [
+          -0.22,
+          1.177,
+          -0.1
+        ],
+        [
+          0.22,
+          1.398,
+          0.018
+        ]
+      ],
+      "set": {
+        "material": "track_pad",
+        "feature": "plain"
+      }
+    },
+    {
+      "part": "track-100-23-0-link",
+      "box": [
+        [
+          -0.22,
+          1.446,
+          -0.1
+        ],
+        [
+          0.22,
+          1.664,
+          0.018
+        ]
+      ],
+      "set": {
+        "material": "track_pad",
+        "feature": "plain"
+      }
+    }
+  ],
+  "decision": {
+    "route": "provided",
+    "status": "ready",
+    "note": "M1A2 本地实验专用手工标注。含共享 UV 的优先级。"
+  }
+}

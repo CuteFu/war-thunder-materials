@@ -1,0 +1,23 @@
+{
+  "id": "us_woodland",
+  "version": 1,
+  "label": "美军 · 林地三色",
+  "note": "绿色上分布软边棕色与深色斑块。",
+  "source": "us_modern",
+  "confidence": "风格近似",
+  "operator": "us",
+  "branch": "ground",
+  "era": "modern",
+  "scheme": "woodland",
+  "colors": [
+    "#4C583F",
+    "#67513D",
+    "#272927"
+  ],
+  "mode": "organic",
+  "motif": 1.84,
+  "softness": 0.021,
+  "finish_offset": 0.018,
+  "aging": 0.88,
+  "primer": "#654635"
+}

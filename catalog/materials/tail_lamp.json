@@ -1,0 +1,23 @@
+{
+  "id": "tail_lamp",
+  "version": 1,
+  "label": "红色尾灯",
+  "note": "红色反光灯罩。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "glass",
+  "finish": "fixed",
+  "color": "#8F2319",
+  "under": "#972721",
+  "primer": "#634A39",
+  "rough": 0.221,
+  "metal": 0.077,
+  "grain": 0.16,
+  "variation": 0.51,
+  "wear": 0.02,
+  "soil": 0.25,
+  "wet": 0.5,
+  "rust": 0,
+  "under_metal": 0.07,
+  "alpha": 0.73
+}

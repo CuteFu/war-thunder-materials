@@ -1,0 +1,23 @@
+{
+  "id": "primer",
+  "version": 1,
+  "label": "红棕底漆",
+  "note": "单独指定的外露底漆，整车换漆时保留。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "paint",
+  "finish": "fixed",
+  "color": "#764936",
+  "under": "#868078",
+  "primer": "#634A39",
+  "rough": 0.702,
+  "metal": 0.018,
+  "grain": 0.79,
+  "variation": 0.92,
+  "wear": 0.86,
+  "soil": 1.08,
+  "wet": 1.0,
+  "rust": 0.9,
+  "under_metal": 0.8,
+  "alpha": 1.0
+}

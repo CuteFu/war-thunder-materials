@@ -1,0 +1,23 @@
+{
+  "id": "grip",
+  "version": 1,
+  "label": "防滑颗粒层",
+  "note": "步行平台和登车踏板的高频粗粒。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "grip",
+  "finish": "steel",
+  "color": "#4A503D",
+  "under": "#74716A",
+  "primer": "#634A39",
+  "rough": 0.764,
+  "metal": 0.015,
+  "grain": 1.33,
+  "variation": 1.45,
+  "wear": 1.18,
+  "soil": 1.21,
+  "wet": 1.2,
+  "rust": 0.63,
+  "under_metal": 0.79,
+  "alpha": 1.0
+}

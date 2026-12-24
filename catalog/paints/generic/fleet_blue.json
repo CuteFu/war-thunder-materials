@@ -1,0 +1,21 @@
+{
+  "id": "fleet_blue",
+  "version": 1,
+  "label": "海面 · 蓝灰",
+  "note": "海军蓝灰，配合盐雾和显式水线测试舰体分区。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "generic",
+  "branch": "naval",
+  "era": "unknown",
+  "scheme": "neutral",
+  "colors": [
+    "#516777"
+  ],
+  "mode": "solid",
+  "motif": 1.6,
+  "softness": 0.016,
+  "finish_offset": -0.05,
+  "aging": 0.42,
+  "primer": "#6F4038"
+}

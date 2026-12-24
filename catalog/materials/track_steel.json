@@ -1,0 +1,23 @@
+{
+  "id": "track_steel",
+  "version": 1,
+  "label": "履带钢",
+  "note": "配合 track 特征模拟接地磨亮。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "alloy",
+  "finish": "fixed",
+  "color": "#393632",
+  "under": "#95918A",
+  "primer": "#634A39",
+  "rough": 0.567,
+  "metal": 0.607,
+  "grain": 1.18,
+  "variation": 1.18,
+  "wear": 1.25,
+  "soil": 1.16,
+  "wet": 1.24,
+  "rust": 0.64,
+  "under_metal": 0.84,
+  "alpha": 1.0
+}

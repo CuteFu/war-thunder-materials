@@ -1,0 +1,26 @@
+{
+  "id": "wet_mud",
+  "version": 1,
+  "label": "湿地泥泞",
+  "note": "低位溅泥和雨水带来的表面反光。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "dust_color": "#77684F",
+  "mud_color": "#604A34",
+  "rust_color": "#73432C",
+  "salt_color": "#B1A98F",
+  "dust": 0.21,
+  "mud": 1.16,
+  "rain": 1.21,
+  "snow": 0,
+  "salt": 0,
+  "abrasive": 0.12,
+  "humid": 0.91,
+  "settling": 0.4,
+  "wind": [
+    -0.32,
+    0.25
+  ],
+  "splash_height": 1.28,
+  "grain_size": 1.53
+}

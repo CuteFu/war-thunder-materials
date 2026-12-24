@@ -1,0 +1,23 @@
+{
+  "id": "cast_iron",
+  "version": 1,
+  "label": "铸铁",
+  "note": "粗粒深色铸件。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "alloy",
+  "finish": "fixed",
+  "color": "#504D47",
+  "under": "#8F877C",
+  "primer": "#634A39",
+  "rough": 0.686,
+  "metal": 0.63,
+  "grain": 2.65,
+  "variation": 1.38,
+  "wear": 0.86,
+  "soil": 1.19,
+  "wet": 0.97,
+  "rust": 1,
+  "under_metal": 0.81,
+  "alpha": 1.0
+}

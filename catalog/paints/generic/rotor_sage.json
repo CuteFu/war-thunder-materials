@@ -1,0 +1,21 @@
+{
+  "id": "rotor_sage",
+  "version": 1,
+  "label": "旋翼 · 灰绿",
+  "note": "低饱和灰绿色，适用于通用直升机与救援机体。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "generic",
+  "branch": "air",
+  "era": "unknown",
+  "scheme": "neutral",
+  "colors": [
+    "#546251"
+  ],
+  "mode": "solid",
+  "motif": 1.6,
+  "softness": 0.016,
+  "finish_offset": -0.035,
+  "aging": 0.42,
+  "primer": "#8B9564"
+}

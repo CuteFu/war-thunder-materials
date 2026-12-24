@@ -1,0 +1,23 @@
+{
+  "id": "inner_enamel",
+  "version": 1,
+  "label": "浅象牙内壁",
+  "note": "内壁保留浅漆，不随外部换色。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "paint",
+  "finish": "fixed",
+  "color": "#A5A491",
+  "under": "#807C77",
+  "primer": "#634A39",
+  "rough": 0.581,
+  "metal": 0.023,
+  "grain": 0.67,
+  "variation": 0.81,
+  "wear": 0.54,
+  "soil": 0.38,
+  "wet": 0.27,
+  "rust": 0.43,
+  "under_metal": 0.77,
+  "alpha": 1.0
+}

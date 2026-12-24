@@ -1,0 +1,23 @@
+{
+  "id": "optic_violet",
+  "version": 1,
+  "label": "紫色镀膜镜片",
+  "note": "紫色反射倾向的独立镜片。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "glass",
+  "finish": "fixed",
+  "color": "#382C44",
+  "under": "#473B52",
+  "primer": "#634A39",
+  "rough": 0.087,
+  "metal": 0.155,
+  "grain": 0.08,
+  "variation": 0.33,
+  "wear": 0.02,
+  "soil": 0.13,
+  "wet": 0.35,
+  "rust": 0,
+  "under_metal": 0.13,
+  "alpha": 1.0
+}

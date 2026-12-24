@@ -1,0 +1,652 @@
+{
+  "geometry_id": "e3f18135f24dfc1a6aee9996dfd1012b3ece35af3a69162e73b9aed16a38195a",
+  "triangles": 32916,
+  "part_count": 32,
+  "size_m": [
+    2.4865,
+    1.686,
+    1.6525
+  ],
+  "parts": [
+    {
+      "name": "01_tub",
+      "triangles": 60,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.19275,
+          -0.538,
+          0.1915
+        ],
+        [
+          1.01725,
+          0.538,
+          0.7315
+        ]
+      ]
+    },
+    {
+      "name": "02_deck",
+      "triangles": 180,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.22025,
+          -0.828,
+          0.6825
+        ],
+        [
+          1.12475,
+          0.828,
+          0.8605
+        ]
+      ]
+    },
+    {
+      "name": "03_hinges",
+      "triangles": 3232,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.22275,
+          -0.842,
+          0.2115
+        ],
+        [
+          1.23825,
+          0.842,
+          1.286
+        ]
+      ]
+    },
+    {
+      "name": "04_sensor_pod",
+      "triangles": 496,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.14225,
+          -0.341,
+          0.989
+        ],
+        [
+          0.40075,
+          0.341,
+          1.3555
+        ]
+      ]
+    },
+    {
+      "name": "05_optics",
+      "triangles": 220,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          0.42525,
+          0.037,
+          1.0845
+        ],
+        [
+          0.43725,
+          0.209,
+          1.2565
+        ]
+      ]
+    },
+    {
+      "name": "06_filter",
+      "triangles": 220,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          0.42525,
+          -0.177,
+          1.0985
+        ],
+        [
+          0.43725,
+          -0.033,
+          1.2425
+        ]
+      ]
+    },
+    {
+      "name": "07_gaskets",
+      "triangles": 1232,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.19275,
+          -0.585,
+          0.6185
+        ],
+        [
+          1.18925,
+          0.585,
+          1.6525
+        ]
+      ]
+    },
+    {
+      "name": "08_fasteners",
+      "triangles": 3000,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.04175,
+          -0.843,
+          0.184443
+        ],
+        [
+          1.24325,
+          0.843,
+          1.018
+        ]
+      ]
+    },
+    {
+      "name": "09_lamp",
+      "triangles": 312,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          1.18725,
+          -0.466,
+          0.6315
+        ],
+        [
+          1.19925,
+          0.466,
+          0.7275
+        ]
+      ]
+    },
+    {
+      "name": "10_marker",
+      "triangles": 120,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.24325,
+          -0.4675,
+          0.626
+        ],
+        [
+          -1.21625,
+          0.4675,
+          0.683
+        ]
+      ]
+    },
+    {
+      "name": "11_walkways",
+      "triangles": 120,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.99075,
+          -0.7815,
+          0.7425
+        ],
+        [
+          0.89525,
+          0.7815,
+          0.7685
+        ]
+      ]
+    },
+    {
+      "name": "12_vents",
+      "triangles": 960,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.984165,
+          -0.37,
+          0.602854
+        ],
+        [
+          1.18732,
+          0.1535,
+          0.938758
+        ]
+      ]
+    },
+    {
+      "name": "13_track_links",
+      "triangles": 10080,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.178522,
+          -0.805,
+          0.0185
+        ],
+        [
+          1.083022,
+          0.805,
+          0.5725
+        ]
+      ]
+    },
+    {
+      "name": "14_track_pads",
+      "triangles": 5040,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.196804,
+          -0.763,
+          0.0
+        ],
+        [
+          1.101304,
+          0.763,
+          0.591
+        ]
+      ]
+    },
+    {
+      "name": "15_loop",
+      "triangles": 364,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          0.744581,
+          -0.318467,
+          0.878634
+        ],
+        [
+          0.909207,
+          0.318467,
+          0.948366
+        ]
+      ]
+    },
+    {
+      "name": "16_hatches",
+      "triangles": 404,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.06175,
+          -0.4425,
+          0.8475
+        ],
+        [
+          0.97375,
+          0.4425,
+          0.9655
+        ]
+      ]
+    },
+    {
+      "name": "17_pouch",
+      "triangles": 60,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.96075,
+          0.157,
+          0.9045
+        ],
+        [
+          -0.34475,
+          0.381,
+          1.0645
+        ]
+      ]
+    },
+    {
+      "name": "18_belts",
+      "triangles": 120,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.86425,
+          0.15,
+          0.9045
+        ],
+        [
+          -0.44125,
+          0.388,
+          1.0765
+        ]
+      ]
+    },
+    {
+      "name": "19_shields",
+      "triangles": 360,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.09875,
+          -0.8325,
+          0.467
+        ],
+        [
+          1.00325,
+          0.8325,
+          0.718
+        ]
+      ]
+    },
+    {
+      "name": "20_rails",
+      "triangles": 776,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.03075,
+          -0.544,
+          0.8385
+        ],
+        [
+          0.96125,
+          0.544,
+          1.2665
+        ]
+      ]
+    },
+    {
+      "name": "21_aerial",
+      "triangles": 120,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.323584,
+          -0.476,
+          0.9155
+        ],
+        [
+          -0.18175,
+          -0.424,
+          1.640222
+        ]
+      ]
+    },
+    {
+      "name": "22_guard",
+      "triangles": 120,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          0.931899,
+          -0.581,
+          0.4455
+        ],
+        [
+          1.20375,
+          0.581,
+          0.804116
+        ]
+      ]
+    },
+    {
+      "name": "wheel_R1",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.10775,
+          -0.813,
+          0.0785
+        ],
+        [
+          -0.68975,
+          -0.531,
+          0.4965
+        ]
+      ]
+    },
+    {
+      "name": "wheel_R2",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.68225,
+          -0.813,
+          0.0785
+        ],
+        [
+          -0.26425,
+          -0.531,
+          0.4965
+        ]
+      ]
+    },
+    {
+      "name": "wheel_R3",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.25675,
+          -0.813,
+          0.0785
+        ],
+        [
+          0.16125,
+          -0.531,
+          0.4965
+        ]
+      ]
+    },
+    {
+      "name": "wheel_R4",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          0.16875,
+          -0.813,
+          0.0785
+        ],
+        [
+          0.58675,
+          -0.531,
+          0.4965
+        ]
+      ]
+    },
+    {
+      "name": "wheel_R5",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          0.59425,
+          -0.813,
+          0.0785
+        ],
+        [
+          1.01225,
+          -0.531,
+          0.4965
+        ]
+      ]
+    },
+    {
+      "name": "wheel_L1",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -1.10775,
+          0.531,
+          0.0785
+        ],
+        [
+          -0.68975,
+          0.813,
+          0.4965
+        ]
+      ]
+    },
+    {
+      "name": "wheel_L2",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.68225,
+          0.531,
+          0.0785
+        ],
+        [
+          -0.26425,
+          0.813,
+          0.4965
+        ]
+      ]
+    },
+    {
+      "name": "wheel_L3",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          -0.25675,
+          0.531,
+          0.0785
+        ],
+        [
+          0.16125,
+          0.813,
+          0.4965
+        ]
+      ]
+    },
+    {
+      "name": "wheel_L4",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          0.16875,
+          0.531,
+          0.0785
+        ],
+        [
+          0.58675,
+          0.813,
+          0.4965
+        ]
+      ]
+    },
+    {
+      "name": "wheel_L5",
+      "triangles": 532,
+      "degenerate": 0,
+      "zero_uv": 0,
+      "flipped_uv": 0,
+      "external_uv": 0,
+      "bounds_m": [
+        [
+          0.59425,
+          0.531,
+          0.0785
+        ],
+        [
+          1.01225,
+          0.813,
+          0.4965
+        ]
+      ]
+    }
+  ]
+}

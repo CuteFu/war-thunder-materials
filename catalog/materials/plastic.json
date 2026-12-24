@@ -1,0 +1,23 @@
+{
+  "id": "plastic",
+  "version": 1,
+  "label": "工程塑料",
+  "note": "水壶、工具箱等模塑制品。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "plastic",
+  "finish": "fixed",
+  "color": "#444B38",
+  "under": "#444A3C",
+  "primer": "#634A39",
+  "rough": 0.684,
+  "metal": 0,
+  "grain": 0.69,
+  "variation": 0.84,
+  "wear": 0.47,
+  "soil": 0.83,
+  "wet": 0.81,
+  "rust": 0,
+  "under_metal": 0,
+  "alpha": 1.0
+}

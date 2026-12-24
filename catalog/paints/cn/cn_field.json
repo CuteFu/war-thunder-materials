@@ -1,0 +1,21 @@
+{
+  "id": "cn_field",
+  "version": 1,
+  "label": "中国 · 野战绿",
+  "note": "偏暖的单色陆战绿。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "cn",
+  "branch": "ground",
+  "era": "cold_war",
+  "scheme": "green",
+  "colors": [
+    "#48553B"
+  ],
+  "mode": "solid",
+  "motif": 1.67,
+  "softness": 0.013,
+  "finish_offset": -0.032,
+  "aging": 1.09,
+  "primer": "#784933"
+}

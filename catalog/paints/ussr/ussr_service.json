@@ -1,0 +1,21 @@
+{
+  "id": "ussr_service",
+  "version": 1,
+  "label": "苏联 · 冷战深绿",
+  "note": "偏冷的深绿服役车风格。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "ussr",
+  "branch": "ground",
+  "era": "cold_war",
+  "scheme": "green",
+  "colors": [
+    "#3F503A"
+  ],
+  "mode": "solid",
+  "motif": 1.8,
+  "softness": 0.021,
+  "finish_offset": -0.021,
+  "aging": 1.08,
+  "primer": "#774537"
+}

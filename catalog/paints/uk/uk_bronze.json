@@ -1,0 +1,21 @@
+{
+  "id": "uk_bronze",
+  "version": 1,
+  "label": "英国 · 青铜绿",
+  "note": "较深且相对光滑的英式绿色。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "uk",
+  "branch": "ground",
+  "era": "cold_war",
+  "scheme": "green",
+  "colors": [
+    "#37493C"
+  ],
+  "mode": "solid",
+  "motif": 1.4,
+  "softness": 0.018,
+  "finish_offset": -0.103,
+  "aging": 0.84,
+  "primer": "#705142"
+}

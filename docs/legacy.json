@@ -1,0 +1,385 @@
+{
+  "engine": "external dedicated V1 reference, isolated",
+  "dds": 62,
+  "matched": 63,
+  "files": [
+    {
+      "file": "fo_apu_ao.dds",
+      "byte_count": 1398256,
+      "matches": true,
+      "sha256": "675cd34e11d2873f891864597b754175e5ff9bc6d002447e150e83f204e65072"
+    },
+    {
+      "file": "fo_apu_c.dds",
+      "byte_count": 1398256,
+      "matches": true,
+      "sha256": "f62c253ea36ebebab12a095b19daac9ed06a19a350bebcfd1ea5c72c00640c89"
+    },
+    {
+      "file": "fo_apu_n.dds",
+      "byte_count": 1398256,
+      "matches": true,
+      "sha256": "622c8b107885c4e9e1cd7102d7ca8491f99e29a8c46554742e614b24a49f34cf"
+    },
+    {
+      "file": "fo_belt_50_ao.dds",
+      "byte_count": 43856,
+      "matches": true,
+      "sha256": "f50e1dc31133517f71942ea3252837347acd2d4aa7c30c763a4bee29e3dac7fc"
+    },
+    {
+      "file": "fo_belt_50_c.dds",
+      "byte_count": 43856,
+      "matches": true,
+      "sha256": "f3a34934b8d04eeefadb4a88e280f7187651defaceac420adae9ce1faf20c999"
+    },
+    {
+      "file": "fo_belt_50_n.dds",
+      "byte_count": 43856,
+      "matches": true,
+      "sha256": "482d1d7296c395fa020e3b690249966b8fb2a6b41a4d6d58ac6f46d109cd4936"
+    },
+    {
+      "file": "fo_belt_762_ao.dds",
+      "byte_count": 43920,
+      "matches": true,
+      "sha256": "5eca25da50b4b56ec7024eee9211b94ca8f8e8b010b65a5691718fb307758b01"
+    },
+    {
+      "file": "fo_belt_762_c.dds",
+      "byte_count": 43920,
+      "matches": true,
+      "sha256": "6d5eb8c0c60c66d4f2c52e32c3de3870b23d4cb46acee7d8c449684cc993a072"
+    },
+    {
+      "file": "fo_belt_762_n.dds",
+      "byte_count": 43920,
+      "matches": true,
+      "sha256": "064d417a47940fb42ac173fa44ef54fd2d17332b67d26bc186cdecdd4dd8b05c"
+    },
+    {
+      "file": "fo_bore_c.dds",
+      "byte_count": 22032,
+      "matches": true,
+      "sha256": "5798da5102f65542e755ae2542d970d70f61f8a6bc7c659719ec75d79ee8c12e"
+    },
+    {
+      "file": "fo_bore_n.dds",
+      "byte_count": 22032,
+      "matches": true,
+      "sha256": "7dd853bd37cb69a8ce0949de5ce4e4c8ffda809539fb0f28ef8416ff4a6a95d1"
+    },
+    {
+      "file": "fo_box_ao.dds",
+      "byte_count": 174928,
+      "matches": true,
+      "sha256": "0f7d7fcad34526f01b445103a1d72be7d362f24f70864e690c1ced59e0b9b3fd"
+    },
+    {
+      "file": "fo_box_c.dds",
+      "byte_count": 174928,
+      "matches": true,
+      "sha256": "e1d769ad451445f566a3c07a28a5ca28c1a8696b02c3ce5c20f5c3e9c23f72bf"
+    },
+    {
+      "file": "fo_box_n.dds",
+      "byte_count": 174928,
+      "matches": true,
+      "sha256": "18c19fcc3a0c589b4cf716fbf7f8d08418f0d94e2c243906b5e20355964405cb"
+    },
+    {
+      "file": "fo_can_ao.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "bfa73101f76670f4ad13226ad232aa1c32c6582692ba2da81213e4bcc3a4a82e"
+    },
+    {
+      "file": "fo_can_c.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "6156b85cdab836a03bc9c0b396d1e326854958ffa6f2e709e706efd9859b8cdd"
+    },
+    {
+      "file": "fo_can_n.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "e92a23cb3918882f2673ac30bcc709932bca40fefaed1338a7607080c9406c9c"
+    },
+    {
+      "file": "fo_distant_ao.dds",
+      "byte_count": 349712,
+      "matches": true,
+      "sha256": "74cbba5178510473544b3393399b244dccc1f741519a8333045827b6af7a1b78"
+    },
+    {
+      "file": "fo_distant_c.dds",
+      "byte_count": 349712,
+      "matches": true,
+      "sha256": "00f53e8681e2e335601d7b356419810b44be2ad24dc6b3a934c35e7df241f23f"
+    },
+    {
+      "file": "fo_distant_n.dds",
+      "byte_count": 349712,
+      "matches": true,
+      "sha256": "ef5f92f2650bdd9b3e9af7d662977694a59b3655ff5678c765ec8a54baa20302"
+    },
+    {
+      "file": "fo_guard_ao.dds",
+      "byte_count": 43856,
+      "matches": true,
+      "sha256": "55b2017d33dbff997b35868dfc1b872354edc6d66360a598d3a26f64393c3255"
+    },
+    {
+      "file": "fo_guard_c.dds",
+      "byte_count": 43856,
+      "matches": true,
+      "sha256": "974547e26676070cc8412a2c6d1a28430a540005286c40cd91ae7ec86c76aba9"
+    },
+    {
+      "file": "fo_guard_n.dds",
+      "byte_count": 43856,
+      "matches": true,
+      "sha256": "063e5fbf9baa87fad4856b31e3f0000863f65539544003407e47e226d3e31d44"
+    },
+    {
+      "file": "fo_gun_ao.dds",
+      "byte_count": 699216,
+      "matches": true,
+      "sha256": "326ee34f2da83af61096f54d8d8f6cc1bc1bd1e8dd938c030a02e820b5c5815e"
+    },
+    {
+      "file": "fo_gun_c.dds",
+      "byte_count": 699216,
+      "matches": true,
+      "sha256": "770081031e135efa00f0769be6b53f351da91a04ca8fef8618921750eabaa3ab"
+    },
+    {
+      "file": "fo_gun_n.dds",
+      "byte_count": 699216,
+      "matches": true,
+      "sha256": "21b0d874b320a62dfa1e09e814cc4376baf13bae9062b4b04f732a2c16dd268e"
+    },
+    {
+      "file": "fo_hull_ao.dds",
+      "byte_count": 5592560,
+      "matches": true,
+      "sha256": "68b03d1473254c678bfb733f4e8fb42ace69aa274d6a2b06d61e5f7ee9709658"
+    },
+    {
+      "file": "fo_hull_c.dds",
+      "byte_count": 5592560,
+      "matches": true,
+      "sha256": "97aded00b4c4c64be0b80025d877b2400ffff322a1afaaa38152b61a11b1e4d1"
+    },
+    {
+      "file": "fo_hull_n.dds",
+      "byte_count": 5592560,
+      "matches": true,
+      "sha256": "ac7afc7a2a5dd216f180c34302600d12ec66470e71f8b569de0d94bf558ee3ef"
+    },
+    {
+      "file": "fo_inner.dds",
+      "byte_count": 22000,
+      "matches": true,
+      "sha256": "96523d0d8703ba8b3fc8473c28df7ffc333f6eb5205720671c4e0ad45b894af6"
+    },
+    {
+      "file": "fo_lamp_c.dds",
+      "byte_count": 87536,
+      "matches": true,
+      "sha256": "f6f45ff4375643463f3f501bee52bc53f1c71a870b54a597aa806b43b7208642"
+    },
+    {
+      "file": "fo_lamp_n.dds",
+      "byte_count": 87536,
+      "matches": true,
+      "sha256": "aa2cbaa5b00ec7d657a8169e9723ff920c7197786292aedf714a48dc8d97cc0e"
+    },
+    {
+      "file": "fo_m240_c.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "fdb1eb2b640e6a5672990862350bb16efeaefb990a213866d8494a3613d3c84b"
+    },
+    {
+      "file": "fo_m240_n.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "0ef2d32d7c289e7e50e0a5f37691f41f2299c1f3d37c31ef9bdc56d8232d1749"
+    },
+    {
+      "file": "fo_m2hb_ao.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "9d637de73b67ed799376b6d9b674c32058e4905f92f5b76b6681577837aa4762"
+    },
+    {
+      "file": "fo_m2hb_c.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "544631b958e54d741a470ca4247feedab9ec4e6b8d346fb02bcb2650e942206c"
+    },
+    {
+      "file": "fo_m2hb_n.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "3a56d83fe833ce2e36bfddf27e8814502c412ace6ce2cdc10453be4c18977f6d"
+    },
+    {
+      "file": "fo_mount_ao.dds",
+      "byte_count": 174928,
+      "matches": true,
+      "sha256": "eecd00de773aa3553773db9237a3298f1d2673280e485569ed2a75e00bf9e08c"
+    },
+    {
+      "file": "fo_mount_c.dds",
+      "byte_count": 174928,
+      "matches": true,
+      "sha256": "fb95f37d7b46f6afa946a62fe8f29616f415e7a332179c3c6e85d117186d28a8"
+    },
+    {
+      "file": "fo_mount_n.dds",
+      "byte_count": 174928,
+      "matches": true,
+      "sha256": "e134373c686b0da1b98a3e5c221578808ce20f829dceb12a3498937fc3d0c07a"
+    },
+    {
+      "file": "fo_olive.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "8b8c840af0bdbf9d525f2e584fa6139ba06da8d20d4d144ae702076bed6d4330"
+    },
+    {
+      "file": "fo_pack_ao.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "e44983b99943f308a43cbc40dd53a6b04272dcb44858b575f1cff325c374c6bc"
+    },
+    {
+      "file": "fo_pack_c.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "aac3fea74af5cf7c28d7fbf730d99b10f71fb073644ad4bae028e25fd5b1b060"
+    },
+    {
+      "file": "fo_pack_n.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "76b4eda846b02dcb77b74e568c15d035f0bafca2f8b6265cf06726c7627e0051"
+    },
+    {
+      "file": "fo_roll_ao.dds",
+      "byte_count": 1398256,
+      "matches": true,
+      "sha256": "ac230aa9e2c52c0b6730938679be1aa5f2ba16b7598c04be0421f4cb8576cc9c"
+    },
+    {
+      "file": "fo_roll_c.dds",
+      "byte_count": 1398256,
+      "matches": true,
+      "sha256": "ad17d94fe098aa20ea5bc97e69a30e3c84d73bacdbc6b3509d207c7d4e7bcaf9"
+    },
+    {
+      "file": "fo_roll_n.dds",
+      "byte_count": 1398256,
+      "matches": true,
+      "sha256": "fe57b913b1680751156b008547adf561b92c56e674c7320cd2a96be79204ffd6"
+    },
+    {
+      "file": "fo_screen_c_ao.dds",
+      "byte_count": 87536,
+      "matches": true,
+      "sha256": "81c9eebd79e482cc1fd179cdfaee27070160843b15775f18867df27b2e454b06"
+    },
+    {
+      "file": "fo_screen_c_c.dds",
+      "byte_count": 87536,
+      "matches": true,
+      "sha256": "3c1a429184c91b80c144498440dde7d3348465566504c784f13d0aebd4fee773"
+    },
+    {
+      "file": "fo_screen_c_n.dds",
+      "byte_count": 87536,
+      "matches": true,
+      "sha256": "6ac6445a83c50338a82eec395fc771730b4a7f49b82bc566cbfba62747914d17"
+    },
+    {
+      "file": "fo_screen_f_ao.dds",
+      "byte_count": 87536,
+      "matches": true,
+      "sha256": "81c9eebd79e482cc1fd179cdfaee27070160843b15775f18867df27b2e454b06"
+    },
+    {
+      "file": "fo_screen_f_c.dds",
+      "byte_count": 87536,
+      "matches": true,
+      "sha256": "f0ffb1c4e9e67244d39d7075cf7f391823adb43de40ec2e62933b60fcaa797a3"
+    },
+    {
+      "file": "fo_screen_f_n.dds",
+      "byte_count": 87536,
+      "matches": true,
+      "sha256": "a6be9a3d5713daa6854f4b426f73b52ba1044c44434d6b7201b06d324d627690"
+    },
+    {
+      "file": "fo_skirts_ao.dds",
+      "byte_count": 1398256,
+      "matches": true,
+      "sha256": "6bfd779682d2a16b1456b10f79a1ec135f669f23f8e65f4ff131d25e38f09b00"
+    },
+    {
+      "file": "fo_skirts_c.dds",
+      "byte_count": 1398256,
+      "matches": true,
+      "sha256": "9d83c80027518997c9046613ed68609aa82f6dabde6c1e708cf4d03ad451deab"
+    },
+    {
+      "file": "fo_skirts_n.dds",
+      "byte_count": 1398256,
+      "matches": true,
+      "sha256": "d3b83f624f8c325af6ffab656f83686e565e5497451be71d473ee2a5a60fab40"
+    },
+    {
+      "file": "fo_track_ao.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "61e08acf3a5883259d9d8e5102b6d1d1dfa445cafaa25be7aaad20ca8ff9f29e"
+    },
+    {
+      "file": "fo_track_c.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "bf17c6f50ea121b53f0f0e10a7eea5993dc84df04b3fad4cc9af835ccef65b93"
+    },
+    {
+      "file": "fo_track_n.dds",
+      "byte_count": 349680,
+      "matches": true,
+      "sha256": "7de77ad38475b8241ed1a10a98677849a78e3f3a4a60e78e44da19aabf0f847b"
+    },
+    {
+      "file": "fo_turret_ao.dds",
+      "byte_count": 5592560,
+      "matches": true,
+      "sha256": "550ed235f17392cf71e924c8942f632be6d128e0fe545e6d1ec6c23d57d4f0a6"
+    },
+    {
+      "file": "fo_turret_c.dds",
+      "byte_count": 5592560,
+      "matches": true,
+      "sha256": "0bd7f260438ce873f405e782c1352c72d41cbd879cfeb5b9a782ebddddeb69da"
+    },
+    {
+      "file": "fo_turret_n.dds",
+      "byte_count": 5592560,
+      "matches": true,
+      "sha256": "6c5f227528694f55380f6077061f0d36b71e3fef84ddf514237ebcc7e0713482"
+    },
+    {
+      "file": "us_m1a2_abrams.blk",
+      "byte_count": 4744,
+      "matches": true,
+      "sha256": "011c74cd6a5a108296b2e53983f0f0a48d5c102c4f9694422d812fe215fb3b8d"
+    }
+  ]
+}

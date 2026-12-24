@@ -1,0 +1,298 @@
+{
+  "scope": "Offline static geometry and UV tests. No model data included. No reference labels for external meshes.",
+  "initial_anonymous_tracked_trial": {
+    "program": {
+      "n": 178,
+      "correct": 81,
+      "key_n": 111,
+      "key_correct": 39
+    },
+    "direct": {
+      "n": 178,
+      "correct": 170,
+      "key_n": 111,
+      "key_correct": 106
+    },
+    "hybrid": {
+      "n": 178,
+      "correct": 170,
+      "key_n": 111,
+      "key_correct": 107
+    }
+  },
+  "standard_external": [
+    {
+      "sample": "main-battle-tank",
+      "source": "Tevy",
+      "groups": 31,
+      "pending_initial": 13,
+      "names_used": true,
+      "triangles": 63364,
+      "rebuilt_uv": true,
+      "zero_uv": 0,
+      "removed_degenerate": 56,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "self_overlap_pixels": 0,
+      "empty_groups": 0
+    },
+    {
+      "sample": "military-utility-vehicle",
+      "source": "Tevy",
+      "groups": 31,
+      "pending_initial": 27,
+      "names_used": true,
+      "triangles": 47210,
+      "rebuilt_uv": true,
+      "zero_uv": 0,
+      "removed_degenerate": 248,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "self_overlap_pixels": 0,
+      "empty_groups": 0
+    },
+    {
+      "sample": "rigid-inflatable-boat",
+      "source": "Tevy",
+      "groups": 14,
+      "pending_initial": 14,
+      "names_used": true,
+      "triangles": 16819,
+      "rebuilt_uv": true,
+      "zero_uv": 4,
+      "removed_degenerate": 16,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "self_overlap_pixels": 0,
+      "empty_groups": 0
+    },
+    {
+      "sample": "stealth-fighter",
+      "source": "Tevy",
+      "groups": 50,
+      "pending_initial": 37,
+      "names_used": true,
+      "triangles": 40464,
+      "rebuilt_uv": true,
+      "zero_uv": 2,
+      "removed_degenerate": 3,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "self_overlap_pixels": 1,
+      "empty_groups": 0
+    },
+    {
+      "sample": "tandem-rotor-helicopter",
+      "source": "Tevy",
+      "groups": 48,
+      "pending_initial": 44,
+      "names_used": true,
+      "triangles": 69791,
+      "rebuilt_uv": true,
+      "zero_uv": 3,
+      "removed_degenerate": 75,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "self_overlap_pixels": 0,
+      "empty_groups": 0
+    },
+    {
+      "sample": "tugboat",
+      "source": "Tevy",
+      "groups": 17,
+      "pending_initial": 15,
+      "names_used": true,
+      "triangles": 39342,
+      "rebuilt_uv": true,
+      "zero_uv": 0,
+      "removed_degenerate": 0,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "self_overlap_pixels": 0,
+      "empty_groups": 0
+    },
+    {
+      "sample": "utility-helicopter",
+      "source": "Tevy",
+      "groups": 70,
+      "pending_initial": 56,
+      "names_used": true,
+      "triangles": 71934,
+      "rebuilt_uv": true,
+      "zero_uv": 9,
+      "removed_degenerate": 182,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "self_overlap_pixels": 0,
+      "empty_groups": 0
+    },
+    {
+      "sample": "vintage-prop-fighter",
+      "source": "Tevy",
+      "groups": 43,
+      "pending_initial": 33,
+      "names_used": true,
+      "triangles": 38324,
+      "rebuilt_uv": true,
+      "zero_uv": 24,
+      "removed_degenerate": 2,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "self_overlap_pixels": 0,
+      "empty_groups": 0
+    },
+    {
+      "sample": "vintage-world-war-tank",
+      "source": "Mint",
+      "groups": 1,
+      "pending_initial": 1,
+      "names_used": true,
+      "triangles": 19532,
+      "rebuilt_uv": false,
+      "zero_uv": 0,
+      "removed_degenerate": 0,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "self_overlap_pixels": 10,
+      "empty_groups": 0
+    }
+  ],
+  "separate_anonymous_stress_test": {
+    "sample": "mars-2020-perseverance-rover",
+    "source": "NASA/JPL",
+    "groups": 252,
+    "pending_initial": 252,
+    "names_used": false,
+    "triangles": 199467,
+    "rebuilt_uv": true,
+    "zero_uv": 163,
+    "removed_degenerate": 54,
+    "pixels": [
+      2048,
+      2048
+    ],
+    "self_overlap_pixels": 7,
+    "empty_groups": 0
+  },
+  "region_correction": {
+    "size": [
+      1024,
+      1024
+    ],
+    "valid": 740348,
+    "regions": {
+      "0": 124598,
+      "1": 124445
+    },
+    "changed_owner": 249043,
+    "same_geometry_cache": true,
+    "diff": {
+      "basecolor": [
+        249037,
+        0
+      ],
+      "normal": [
+        161203,
+        0
+      ],
+      "roughness": [
+        246144,
+        0
+      ],
+      "metallic": [
+        249011,
+        0
+      ],
+      "ao": [
+        2947,
+        0
+      ],
+      "wear": [
+        171196,
+        0
+      ],
+      "dirt": [
+        249043,
+        0
+      ],
+      "snow": [
+        0,
+        0
+      ],
+      "wet": [
+        158747,
+        0
+      ],
+      "rust": [
+        245884,
+        0
+      ],
+      "coverage": [
+        0,
+        0
+      ]
+    }
+  },
+  "bench_320px_6rays_cpu": {
+    "manifest_sha": "e5e60c5114bd7df331239cd94ca266307b1fe8ae5d02940b4f10265006aa9e7c",
+    "verified_count": 100,
+    "passes": [
+      {
+        "version": "0.5.0",
+        "tasks": 100,
+        "unique_inputs": 10,
+        "geometries": 10,
+        "counts": {
+          "done": 37,
+          "queued": 63
+        },
+        "warnings": 22,
+        "reused_pages": 27,
+        "elapsed_seconds": 9.33
+      },
+      {
+        "version": "0.5.0",
+        "tasks": 100,
+        "unique_inputs": 10,
+        "geometries": 10,
+        "counts": {
+          "cached": 37,
+          "done": 63
+        },
+        "warnings": 60,
+        "reused_pages": 63,
+        "elapsed_seconds": 14.4
+      },
+      {
+        "version": "0.5.0",
+        "tasks": 100,
+        "unique_inputs": 10,
+        "geometries": 10,
+        "counts": {
+          "cached": 100
+        },
+        "warnings": 60,
+        "reused_pages": 0,
+        "elapsed_seconds": 7.657
+      }
+    ]
+  }
+}

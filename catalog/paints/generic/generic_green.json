@@ -1,0 +1,21 @@
+{
+  "id": "generic_green",
+  "version": 1,
+  "label": "中性军绿",
+  "note": "国别和年代未知时可选的基础绿。",
+  "source": "studio",
+  "confidence": "自拟风格",
+  "operator": "generic",
+  "branch": "ground",
+  "era": "unknown",
+  "scheme": "neutral",
+  "colors": [
+    "#495142"
+  ],
+  "mode": "solid",
+  "motif": 1.6,
+  "softness": 0.016,
+  "finish_offset": 0,
+  "aging": 1,
+  "primer": "#6A5140"
+}

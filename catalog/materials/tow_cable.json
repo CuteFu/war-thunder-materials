@@ -1,0 +1,23 @@
+{
+  "id": "tow_cable",
+  "version": 1,
+  "label": "编绞钢索",
+  "note": "钢索的绞股高低与油膜。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "cable",
+  "finish": "fixed",
+  "color": "#45443E",
+  "under": "#7A7770",
+  "primer": "#634A39",
+  "rough": 0.576,
+  "metal": 0.684,
+  "grain": 0.85,
+  "variation": 0.92,
+  "wear": 0.69,
+  "soil": 0.98,
+  "wet": 1.1,
+  "rust": 0.57,
+  "under_metal": 0.79,
+  "alpha": 1.0
+}

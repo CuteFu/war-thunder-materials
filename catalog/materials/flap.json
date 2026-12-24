@@ -1,0 +1,23 @@
+{
+  "id": "flap",
+  "version": 1,
+  "label": "挡泥橡胶",
+  "note": "软帘和挡泥板，比普通胶料更易挂泥。",
+  "source": "studio",
+  "confidence": "自拟参数",
+  "family": "rubber",
+  "finish": "fixed",
+  "color": "#2D2F2B",
+  "under": "#363731",
+  "primer": "#634A39",
+  "rough": 0.848,
+  "metal": 0,
+  "grain": 1,
+  "variation": 0.83,
+  "wear": 0.71,
+  "soil": 1.47,
+  "wet": 1.36,
+  "rust": 0,
+  "under_metal": 0,
+  "alpha": 1.0
+}
