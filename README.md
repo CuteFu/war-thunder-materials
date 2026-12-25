@@ -4,11 +4,11 @@
 
 [下载 Windows x64 安装包](https://github.com/CuteFu/war-thunder-materials/releases/download/v0.5.0/WT-Materials-0.5.0-win64.zip)　·　[版本与校验值](https://github.com/CuteFu/war-thunder-materials/releases/tag/v0.5.0)　·　[查看实测](docs/field-tests.md)　·　[报告贴图问题](https://github.com/CuteFu/war-thunder-materials/issues/new?template=texture-report.md)
 
-| 林地迷彩 | 沙色漆 | 冬季积雪 |
-| :---: | :---: | :---: |
-| ![巡检车林地漆](docs/samples/us_woodland.jpg) | ![巡检车沙色漆](docs/samples/us_sand.jpg) | ![巡检车冬季积雪](docs/samples/winter_snow.jpg) |
+![同一辆 T-72B 的三段对照，从左到右依次为白模、WT Materials 生成的风沙涂装和游戏原版贴图](docs/t72b-comparison.jpg)
 
-同一台原创巡检车的离线渲染。库内有 **27 种基材、23 套面漆、8 种环境和 5 档车况**。解压后可直接打开 [离线目录](docs/index.html) 看 63 张小样，按使用方、年代和表面用途检索。
+**T-72B** · 三段均在 Blender 中以相同机位和光照渲染。中间用 WT Materials 的「深橄榄绿」和「荒漠风沙」预设生成，右侧使用《战争雷霆》原版贴图。
+
+库内有 **27 种基材、23 套面漆、8 种环境和 5 档车况**。解压后可直接打开 [离线目录](docs/index.html) 看 63 张小样，按使用方、年代和表面用途检索。
 
 ## 先跑通示例
 
